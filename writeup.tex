@@ -1,0 +1,47 @@
+\documentclass{article}
+\usepackage[alldates=year, block=space, style=apa]{biblatex}
+\usepackage{graphicx} % Required for inserting images
+\bibliography{references}
+
+
+\title{qb-age-curve}
+\author{Elisabeth Millington}
+\date{February 2026}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+    
+\end{abstract}
+
+\section{Introduction}
+\section{Literature Review}
+The quarterback position in the National Football League is incredibly important and can dictate a team's offensive success. In fact, quarterbacks are the most important position as it pertains to a team’s win/loss record (Hughes et al., 2015). As a result, it is important for teams to be able to have proper expectations of their quarterback’s performance for the next season. Quarterbacks are often the highest-paid players on a team, and predicting future performance is critical for contract negotiations and extensions, as well as for determining when to draft a new quarterback. 
+
+When defining quarterback performance, it is important to find a metric that captures the complex components of the position. Additionally, it is important to try to separate quarterback strength from the strength (or weakness) of the other offensive players, such as wide receivers and offensive linemen. Most traditional metrics, such as passer rating, do not take into account anything beyond raw quarterback statistics. A study of three different passer rating calculations found that they are highly sensitive to small changes in statistics, rendering them ineffective for evaluating the performance of quarterbacks with similar skill levels (\cite{albert_jump_2019}). This is problematic because many quarterbacks in the NFL are at a relatively similar skill level, so it is important to identify who performs better and is a better value.
+
+One alternative to these traditional passer ratings is ESPN’s Total Quarterback Rating (Total QBR), a quarterback efficiency stat scaled from 0-100 that separates the quarterback’s contributions from those of teammates and does not take garbage time into account (\cite{katz_how_2016}). There are also methods of using data to calculate quarterback performance. One study used spatiotemporal data to evaluate quarterback performance and decision-making (\cite{reyers_quarterback_2021}). However, NFL tracking data is not widely available, which would make it difficult to use for evaluation in this project. Another study provides a method of calculating individual wins above replacement (WAR) for offensive NFL players using play-by-play data (\cite{yurko_nflwar_2018}). Using nflWAR would make it easier to separate quarterback performance from other offensive players, and would also allow non-quarterback offensive strengths (e.g., receiver core or offensive line) to be used as covariates in the predictive model.
+
+Predicting future performance requires predictive modeling rather than descriptive summary methods, such as passer rating, Total QBR, and expected points added. Most prior research on predicting quarterback success focuses on draft projections based on college statistics, not modeling outcomes for established quarterbacks. For example, Craig and Winchester highlight the importance of collegiate statistics for early-career projections but do not examine how a quarterback’s performance evolves once he becomes an established starter (\cite{craig_predicting_2021}). Another study similarly uses pre-draft information to predict the success of college quarterbacks upon entering the NFL (\cite{wolfson_quarterback_2011}). These frameworks provide insight for draft decision-making and early-career evaluations, but they do not directly address the predictive challenge teams face when predicting quarterbacks' season-by-season performance with multiple years of NFL experience. This gap shows the need for models that capture the dynamics of mid-career performance among established professional quarterbacks.
+
+Traditional approaches to this type of predictive modeling typically rely on global regression-based models that incorporate variables such as age, previous performance, and team context. However, there are some significant limitations to global regression-based models. These models assume homogenous aging patterns across quarterbacks because they pool across players. However, there is significant variation in quarterback performance due to many factors. Quarterback performance can largely depend on the strength of the receiving core, the offensive line, and even the offensive coaching and play-calling (\cite{reyers_quarterback_2021}). Additionally, declines in physical performance with aging may be counteracted by increased cognitive ability and game awareness. Peak performance in explosive/sprint athletic events, such as football, typically occurs in the late 20s and then steadily declines (\cite{allen_age_2014}). Additional baseball studies have found similar results of peak performance in late 20s and decline afterward (\cite{bradbury_peak_2009}). However, in football, one study found that quarterback performance declines in their 20s, and then increases into their 30s (\cite{morvant_effects_2021}). However, this is not a longitudinal study and examines only one season of data. It is entirely possible that the younger quarterbacks in this specific year were less talented than the older quarterbacks, which would explain the higher passer rating of 30 and 40-year-olds. 
+
+When examining this research question, it is therefore important to use a metric such as nflWAR (\cite{yurko_nflwar_2018}) that separates quarterback performance from other offensive factors. It is also important to incorporate multiple seasons of data per player and to account for heterogeneity in trajectories, rather than relying on population-level averages.
+
+One approach to prediction is similarity-based modeling, where predictions are informed by historically comparable player seasons. Player comparables are frequently used in football analysis but are rarely formalized within predictive modeling frameworks. Random forests are a type of machine learning model that can perform prediction or classification tasks by combining an ensemble of decision trees (\cite{breiman_random_2001}). Although machine learning methods often achieve high predictive accuracy, they are frequently criticized for lacking interpretability. Interpretability is critical for trusting model predictions in applied decision-making contexts (\cite{ribeiro_why_2016}).
+
+Random forests are particularly useful because they can be interpreted as adaptive nearest-neighbor models (\cite{lin_random_2006}). This interpretation allows each prediction to be broken down into contributions from similar training observations. In this application, random-forest–based similarity enables identification of which prior quarterback seasons most strongly contribute to a given prediction based on the training variables. Rather than assuming a single global aging curve, this approach allows quarterbacks to follow heterogeneous developmental paths, with predictions derived from locally similar players.
+
+Despite the growing use of machine learning in sports analytics, no studies have evaluated whether similarity-based forecasting improves predictions of mid-career NFL quarterback performance relative to traditional regression-based baselines. This gap motivates the research question of whether random-forest–derived player comparables can provide more accurate and interpretable forecasts of quarterback performance for established quarterbacks.
+
+\section{Methodology}
+
+\section{Results}
+
+\section{Discussion}
+
+\section{Conclusion}
+
+% \printbibliography
+\end{document}

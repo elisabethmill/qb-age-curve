@@ -59,7 +59,7 @@ teams <- c(
   "nyj","phi","pit","sea","sfo","tam","oti","was"
 )
 
-seasons <- 2008:2024
+seasons <- 2005:2024
 
 grid <- expand.grid(team = teams, season = seasons)
 

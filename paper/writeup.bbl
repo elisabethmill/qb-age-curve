@@ -1,0 +1,1965 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{apa/apasortcite//global/global/global}
+    \entry{albert_jump_2019}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7b992f9b263a052990e5bbdce4660b75}{%
+           family={Albert},
+           familyi={A\bibinitperiod},
+           given={Laura\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0567396dece0afde1c47edc68e70b6b1}{%
+           family={Angelis},
+           familyi={A\bibinitperiod},
+           given={John\bibnamedelima N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{fullhash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{fullhashraw}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{bibnamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorbibnamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authornamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorfullhash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorfullhashraw}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Quarterback performance can be difficult to rank, and much effort has been spent in creating new rating systems. However, the input statistics for such ratings are subject to randomness and factors outside the quarterback's control. To investigate this variance, we perform a sensitivity analysis of three quarterback rating statistics: the Traditional 1971 rating by Smith, the Burke, and the Wages of Wins ratings. The comparisons are made at the team level for the 32 NFL teams from 2002-2015, thus giving each case an even 16 games. We compute quarterback ratings for each offense with 1-5 additional touchdowns, 1-5 fewer interceptions, 1-5 additional sacks, and a 1-5 percent increase in the passing completion rate. Our sensitivity analysis provides insight into whether an elite passing team could seem mediocre or vice versa based on random outcomes. The results indicate that the Traditional rating is the most sensitive statistic with respect to touchdowns, interceptions, and completions, whereas the Burke rating is most sensitive to sacks. The analysis suggests that team passing offense rankings are highly sensitive to aspects of football that are out of the quarterback's hands (e.g., deflected passes that lead to interceptions). Thus, on the margins, we show arguments about whether a specific quarterback has entered the elite or remains mediocre are irrelevant.}
+      \field{month}{10}
+      \field{note}{arXiv:1910.13347 [stat]}
+      \field{shorttitle}{Jump balls, rating falls, and elite status}
+      \field{title}{Jump balls, rating falls, and elite status: {A} sensitivity analysis of three quarterback rating statistics}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1910.13347
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/LKBDZKIB/Albert and Angelis - 2019 - Jump balls, rating falls, and elite status A sensitivity analysis of three quarterback rating stati.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/LVIHFBUP/1910.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1910.13347
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1910.13347
+      \endverb
+      \keyw{Statistics - Applications,Statistics - Other Statistics}
+    \endentry
+    \entry{allen_age_2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=480933c75a1f8b2435d23b8a10cb37eb}{%
+           family={Allen},
+           familyi={A\bibinitperiod},
+           given={Sian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd69035604c5a9dadaeda90a7ece0299}{%
+           family={Hopkins},
+           familyi={H\bibinitperiod},
+           given={Will},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{fullhash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{fullhashraw}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{bibnamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorbibnamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authornamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorfullhash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorfullhashraw}{5a397cb288afb1102a3b0d183ff73de5}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Knowledge of the age at which elite athletes achieve peak performance could provide important information for long-term athlete development programmes, event selection and strategic decisions regarding resource allocation. The objective of this study was to systematically review published estimates of age of peak performance of elite athletes in the twenty-first century. We searched SPORTDiscus, PubMed and Google Scholar for studies providing estimates of age of peak performance. Here we report estimates as means only for top (international senior) athletes. Estimates were assigned to three event-type categories on the basis of the predominant attributes required for success in the given event (explosive power/sprint, endurance, mixed/skill) and then plotted by event duration for analysis of trends. For both sexes, linear trends reasonably approximated the relationships between event duration and estimates of age of peak performance for explosive power/sprint events and for endurance events. In explosive power/sprint events, estimates decreased with increasing event duration, ranging from {\textasciitilde}27 years (athletics throws, {\textasciitilde}1-5 s) to {\textasciitilde}20 years (swimming, {\textasciitilde}21-245 s). Conversely, estimates for endurance events increased with increasing event duration, ranging from {\textasciitilde}20 years (swimming, {\textasciitilde}2-15 min) to {\textasciitilde}39 years (ultra-distance cycling, {\textasciitilde}27-29 h). There was little difference in estimates of peak age for these event types between men and women. Estimations of the age of peak performance for athletes specialising in specific events and of event durations that may best suit talent identification of athletes can be obtained from the equations of the linear trends. There were insufficient data to investigate trends for mixed/skill events. Differences in the attributes required for success in different sporting events likely contribute to the wide range of peak-performance ages of elite athletes. Understanding the relationships between age of peak competitive performance and event duration should be useful for tracking athlete progression and talent identification.}
+      \field{journaltitle}{Sports medicine (Auckland, N.Z.)}
+      \field{month}{8}
+      \field{shorttitle}{Age of {Peak} {Competitive} {Performance} of {Elite} {Athletes}}
+      \field{title}{Age of {Peak} {Competitive} {Performance} of {Elite} {Athletes}: {A} {Systematic} {Review}}
+      \field{volume}{44}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.1007/s40279-014-0239-x
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/PQWG65VV/Allen and Hopkins - 2014 - Age of Peak Competitive Performance of Elite Athletes A Systematic Review.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{bradbury_peak_2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=92f40647e7e5b683781f5489550285b2}{%
+           family={Bradbury},
+           familyi={B\bibinitperiod},
+           given={John\bibnamedelima Charles},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{fullhash}{92f40647e7e5b683781f5489550285b2}
+      \strng{fullhashraw}{92f40647e7e5b683781f5489550285b2}
+      \strng{bibnamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorbibnamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authornamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorfullhash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorfullhashraw}{92f40647e7e5b683781f5489550285b2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0264-0414, 1466-447X}
+      \field{journaltitle}{Journal of Sports Sciences}
+      \field{month}{4}
+      \field{number}{6}
+      \field{shorttitle}{Peak athletic performance and ageing}
+      \field{title}{Peak athletic performance and ageing: {Evidence} from baseball}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{27}
+      \field{year}{2009}
+      \field{urldateera}{ce}
+      \field{pages}{599\bibrangedash 610}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1080/02640410802691348
+      \endverb
+      \verb{urlraw}
+      \verb http://www.tandfonline.com/doi/abs/10.1080/02640410802691348
+      \endverb
+      \verb{url}
+      \verb http://www.tandfonline.com/doi/abs/10.1080/02640410802691348
+      \endverb
+    \endentry
+    \entry{breiman_random_2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Random forests are a combination of tree predictors such that each tree depends on the values of a random vector sampled independently and with the same distribution for all trees in the forest. The generalization error for forests converges a.s. to a limit as the number of trees in the forest becomes large. The generalization error of a forest of tree classifiers depends on the strength of the individual trees in the forest and the correlation between them. Using a random selection of features to split each node yields error rates that compare favorably to Adaboost (Y. Freund \& R. Schapire, Machine Learning: Proceedings of the Thirteenth International conference, ***, 148–156), but are more robust with respect to noise. Internal estimates monitor error, strength, and correlation and these are used to show the response to increasing the number of features used in the splitting. Internal estimates are also used to measure variable importance. These ideas are also applicable to regression.}
+      \field{issn}{1573-0565}
+      \field{journaltitle}{Machine Learning}
+      \field{month}{10}
+      \field{number}{1}
+      \field{title}{Random {Forests}}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{45}
+      \field{year}{2001}
+      \field{urldateera}{ce}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1023/A:1010933404324
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/MNWSWN39/Breiman - 2001 - Random Forests.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1023/A:1010933404324
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1023/A:1010933404324
+      \endverb
+      \keyw{classification,ensemble,regression}
+    \endentry
+    \entry{carl_nflfastr_2026}{misc}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=58c758ceef6bc5dba98ac5c160c669d2}{%
+           family={Carl},
+           familyi={C\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a33ceb69c9f79183885717382631150d}{%
+           family={Baldwin},
+           familyi={B\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da527238633a6f41aaf488f0e4b93d4c}{%
+           family={Sharpe},
+           familyi={S\bibinitperiod},
+           given={Lee},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81ef8494145c442bb664d35fd1acf356}{%
+           family={Horowitz},
+           familyi={H\bibinitperiod},
+           given={Maksim},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a27a39770a5ca41a8d463f79d12d7af5}{%
+           family={Yurko},
+           familyi={Y\bibinitperiod},
+           given={Ron},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0aba9a1e7b0421994201459d232fce3b}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae78df57ad50d8f601ae741f8e553737}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={Tan},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8452f51dd074734e47bec087ab5ecad0}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2aeb6f579132a90362f8b55b1f1674e}
+      \strng{fullhash}{7a84448e8487269132a4a22074727ec2}
+      \strng{fullhashraw}{7a84448e8487269132a4a22074727ec2}
+      \strng{bibnamehash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authorbibnamehash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authornamehash}{b2aeb6f579132a90362f8b55b1f1674e}
+      \strng{authorfullhash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authorfullhashraw}{7a84448e8487269132a4a22074727ec2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A set of functions to access National Football League play-by-play data from {<}https://www.nfl.com/{>}.}
+      \field{month}{2}
+      \field{shorttitle}{{nflfastR}}
+      \field{title}{{nflfastR}: {Functions} to {Efficiently} {Access} {NFL} {Play} by {Play} {Data}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cran.r-project.org/web/packages/nflfastR/index.html
+      \endverb
+      \verb{url}
+      \verb https://cran.r-project.org/web/packages/nflfastR/index.html
+      \endverb
+      \keyw{SportsAnalytics}
+    \endentry
+    \entry{craig_predicting_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1a46d87183d8925dea7cc44c753ceee6}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi Dean},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f17940a3bb95ba56f01100248754237d}{%
+           family={Winchester},
+           familyi={W\bibinitperiod},
+           given={Niven},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{fullhash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{fullhashraw}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{bibnamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorbibnamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authornamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorfullhash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorfullhashraw}{746303c5ae69f086b46e3461ab9847cf}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We use college football data and, in some cases, ESPN scout grades to estimate (1) attributes that are likely to result in a college quarterback being selected by a national football league (NFL) team, and (2) the performance of rookie quarterbacks in the NFL. We find that both college passing and rushing ability are significantly correlated with NFL selection, with strong passing ability the most important trait for making the NFL. Among quarterbacks selected for the NFL, college rushing ability is significantly correlated with NFL performance, but college passing ability is not. College rushing ability is also a significant determinant of NFL performance when scout grades are included as an explanatory variable. We conclude that rushing prowess is the key determinant of the NFL success of quarterbacks with sufficient passing skills to warrant NFL selection. Our findings also indicate that scouts systematically undervalue rushing ability when assessing the NFL potential of college quarterbacks.}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{2}
+      \field{title}{Predicting the national football league potential of college quarterbacks}
+      \field{urlday}{26}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{295}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{733\bibrangedash 743}
+      \range{pages}{11}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/JK8WHK2B/v295y2021i2p733-743.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://ideas.repec.org//a/eee/ejores/v295y2021i2p733-743.html
+      \endverb
+      \verb{url}
+      \verb https://ideas.repec.org//a/eee/ejores/v295y2021i2p733-743.html
+      \endverb
+      \keyw{Multivariate regression analysis,OR in sports,Selection}
+    \endentry
+    \entry{ho_nflreadr_2025}{misc}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=ae78df57ad50d8f601ae741f8e553737}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={Tan},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=58c758ceef6bc5dba98ac5c160c669d2}{%
+           family={Carl},
+           familyi={C\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8452f51dd074734e47bec087ab5ecad0}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a33ceb69c9f79183885717382631150d}{%
+           family={Baldwin},
+           familyi={B\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b6a0d5c5eadff11a9d6a62026d61af6f}{%
+           family={Mock},
+           familyi={M\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da527238633a6f41aaf488f0e4b93d4c}{%
+           family={Sharpe},
+           familyi={S\bibinitperiod},
+           given={Lee},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d1369a1f4c41cab5e6aceecd5dd9b88}{%
+           family={Rajaram},
+           familyi={R\bibinitperiod},
+           given={Pranav},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{155aea3991e71ee101dd3aee894dc33f}
+      \strng{fullhash}{d0b325252a368a89982a661e79763cc5}
+      \strng{fullhashraw}{d0b325252a368a89982a661e79763cc5}
+      \strng{bibnamehash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authorbibnamehash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authornamehash}{155aea3991e71ee101dd3aee894dc33f}
+      \strng{authorfullhash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authorfullhashraw}{d0b325252a368a89982a661e79763cc5}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A minimal package for downloading data from 'GitHub' repositories of the 'nflverse' project.}
+      \field{month}{9}
+      \field{shorttitle}{nflreadr}
+      \field{title}{nflreadr: {Download} 'nflverse' {Data}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cran.r-project.org/web/packages/nflreadr/index.html
+      \endverb
+      \verb{url}
+      \verb https://cran.r-project.org/web/packages/nflreadr/index.html
+      \endverb
+      \keyw{SportsAnalytics}
+    \endentry
+    \entry{hughes_positional_2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=08bd1175d239b363007183ef4ce2f003}{%
+           family={Hughes},
+           familyi={H\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81e66c451c94007c4f80cdb28035aa18}{%
+           family={Koedel},
+           familyi={K\bibinitperiod},
+           given={Cory},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e8647d65e6ed479cfd05219fd9e31d6}{%
+           family={Price},
+           familyi={P\bibinitperiod},
+           given={Joshua\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {EN}%
+      }
+      \list{publisher}{1}{%
+        {SAGE Publications}%
+      }
+      \strng{namehash}{6fa5dd34f35ee0dc9ef5ac67af708a37}
+      \strng{fullhash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{fullhashraw}{dbec9e3e835f65f528bda98381825efc}
+      \strng{bibnamehash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authorbibnamehash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authornamehash}{6fa5dd34f35ee0dc9ef5ac67af708a37}
+      \strng{authorfullhash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authorfullhashraw}{dbec9e3e835f65f528bda98381825efc}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We empirically estimate positional “wins above replacement” (WAR) in the National Football League (NFL). Positional WAR measures the value of players in the NFL, by position, in terms of generating wins. WAR is a commonly used metric to evaluate individual players in professional baseball and basketball in the United States, but to the best of our knowledge, this is the first study to construct WAR measures for American football. A key challenge in constructing these measures is that individual statistics for many football players are not as well developed as in baseball and basketball. Related to this point, the productivity of individual football players, perhaps more than players in any other major sport, is highly dependent on context. We circumvent issues related to measuring productivity for individual players by constructing WAR measures at the position rather than individual level. The identifying variation that we leverage in our study is generated by arguably exogenous player injuries and suspensions. Using data from three seasons and all 32 NFL teams, we show that the most valuable positions in the NFL are quarterback, wide receiver, tight end/fullback, and offensive tackle. Perhaps our most surprising finding is that positional WAR for all positions on the defensive side of the football is zero.}
+      \field{issn}{1527-0025}
+      \field{journaltitle}{Journal of Sports Economics}
+      \field{month}{8}
+      \field{number}{6}
+      \field{title}{Positional {WAR} in the {National} {Football} {League}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{16}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \field{pages}{597\bibrangedash 613}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1177/1527002515580931
+      \endverb
+      \verb{file}
+      \verb SAGE PDF Full Text:/Users/elisabethmillington/Zotero/storage/FI7HX8ZN/Hughes et al. - 2015 - Positional WAR in the National Football League.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1177/1527002515580931
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1177/1527002515580931
+      \endverb
+    \endentry
+    \entry{katz_how_2016}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fa0d11d8e7714799e8e056e4cbafc0f1}{%
+           family={Katz},
+           familyi={K\bibinitperiod},
+           given={Sharon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3a1a7a3009dab9fe12a79c9d87c4951}{%
+           family={Burke},
+           familyi={B\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{fullhash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{fullhashraw}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{bibnamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorbibnamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authornamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorfullhash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorfullhashraw}{855640d5314f3975fe10eb01c6711c9a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Although not perfect, the metric incorporates all of a quarterback's contributions. Check out what goes into the computations.}
+      \field{journaltitle}{ESPN.com}
+      \field{month}{9}
+      \field{shorttitle}{How is {Total} {QBR} calculated?}
+      \field{title}{How is {Total} {QBR} calculated? {We} explain our quarterback rating}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/YCENPFYA/how-is-total-qbr-calculated-we-explain-our-quarterback-rating.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.espn.com/blog/statsinfo/post/_/id/123701/how-is-total-qbr-calculated-we-explain-our-quarterback-rating
+      \endverb
+      \verb{url}
+      \verb https://www.espn.com/blog/statsinfo/post/_/id/123701/how-is-total-qbr-calculated-we-explain-our-quarterback-rating
+      \endverb
+    \endentry
+    \entry{lin_random_2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=83462145d1960e68e830e4b0dd4314ef}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Yi},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f21b7c0154e88b51e06880a7636b54f}{%
+           family={Jeon},
+           familyi={J\bibinitperiod},
+           given={Yongho},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{fullhash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{fullhashraw}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{bibnamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorbibnamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authornamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorfullhash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorfullhashraw}{5578a9ab9ab72aecfd31a46cf845d294}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In this article we study random forests through their connection with a new framework of adaptive nearest-neighbor methods. We introduce a concept of potential nearest neighbors (k-PNNs) and show that random forests can be viewed as adaptively weighted k-PNN methods. Various aspects of random forests can be studied from this perspective. We study the effect of terminal node sizes on the prediction accuracy of random forests. We further show that random forests with adaptive splitting schemes assign weights to k-PNNs in a desirable way: for the estimation at a given target point, these random forests assign voting weights to the k-PNNs of the target point according to the local importance of different input variables. We propose a new simple splitting scheme that achieves desirable adaptivity in a straightforward fashion. This simple scheme can be combined with existing algorithms. The resulting algorithm is computationally faster and gives comparable results. Other possible aspects of random forests, such as using linear combinations in splitting, are also discussed. Simulations and real datasets are used to illustrate the results.}
+      \field{issn}{0162-1459}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{month}{6}
+      \field{note}{\_eprint: https://doi.org/10.1198/016214505000001230}
+      \field{number}{474}
+      \field{title}{Random {Forests} and {Adaptive} {Nearest} {Neighbors}}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{101}
+      \field{year}{2006}
+      \field{urldateera}{ce}
+      \field{pages}{578\bibrangedash 590}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1198/016214505000001230
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/TM8YAM34/Lin and Jeon - 2006 - Random Forests and Adaptive Nearest Neighbors.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1198/016214505000001230
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1198/016214505000001230
+      \endverb
+      \keyw{Adaptive estimation,Boosting,Classification trees,Randomized trees,Regression trees}
+    \endentry
+    \entry{morvant_effects_2021}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=483e3d8fac094c6f2dd776bc5d96c975}{%
+           family={Morvant},
+           familyi={M\bibinitperiod},
+           given={Brett},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=724cd2eb78df88bfb755edc4841dec8c}{%
+           family={Heintz},
+           familyi={H\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a39f1b03d9a8730998c667108ac71fe}{%
+           family={Foreman},
+           familyi={F\bibinitperiod},
+           given={Jeremy},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{80dfa18e85511f3b8a44fb1206dc42f9}
+      \strng{fullhash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{fullhashraw}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{bibnamehash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authorbibnamehash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authornamehash}{80dfa18e85511f3b8a44fb1206dc42f9}
+      \strng{authorfullhash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authorfullhashraw}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Background: Long-distance travel is common for professional athletes; thus, the impact of jet-lag on athletic performance is a relevant topic. Additionally, older individuals take longer to recover from exercise and post-travel fatigue; therefore, it is likely that age and travel affect performance. Objective: The purpose of this study is to investigate the effects of age and travel on NFL quarterback performance. Method: A correlational research design is used to examine the effects of age and travel on NFL quarterback performance. Data were collected from pro-football-reference.com. Quarterback ratings from the 2018 NFL season are analyzed with age, distance traveled, season week, and weeks since the team’s bye week. The interaction of age and distance is also included to examine the impact of the age-distance relationship on performance. Regression analysis is used to predict quarterback ratings. Results: Season week (p = 0.04), weeks since a bye week (p = 0.041), and distance traveled (p = 0.031) have negative effects on quarterback ratings. The age-performance relationship in NFL quarterbacks is non-linear (p = 0.018), with quarterback performance decreasing during an athlete’s 20s and then increasing during an athlete’s 30s. Additionally, ratings of younger quarterbacks decrease with farther distances traveled, while the ratings of older quarterbacks increase with farther distances traveled (p = 0.072). Conclusions: Differences in performance by age with travel may be the result of different severities of jet-lag symptoms experienced by younger and older quarterbacks, as well differences in strategies for managing post-travel fatigue by athletes of different ages.}
+      \field{journaltitle}{International Journal of Kinesiology and Sports Science}
+      \field{month}{1}
+      \field{shorttitle}{Effects of {Age} and {Travel} on {National} {Football} {League} {Quarterback} {Performance}}
+      \field{title}{Effects of {Age} and {Travel} on {National} {Football} {League} {Quarterback} {Performance}: {A} {Correlational} {Study}}
+      \field{volume}{9}
+      \field{year}{2021}
+      \field{pages}{45}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.7575/aiac.ijkss.v.9n.1p.45
+      \endverb
+    \endentry
+    \entry{noauthor_pro_nodate}{misc}{}{}
+      \list{language}{1}{%
+        {en}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Complete source for pro football history including complete player, team, and league stats, awards, records, leaders, rookies and scores.}
+      \field{journaltitle}{Pro-Football-Reference.com}
+      \field{title}{Pro {Football} {Stats}, {History}, {Scores}, {Standings}, {Playoffs}, {Schedule} \& {Records}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/3SBBSV4E/www.pro-football-reference.com.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pro-football-reference.com/
+      \endverb
+      \verb{url}
+      \verb https://www.pro-football-reference.com/
+      \endverb
+    \endentry
+    \entry{reyers_quarterback_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=baa7250f8c0174a5d56daef0e1e04421}{%
+           family={Reyers},
+           familyi={R\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da14b7de6580b87b5202d02602a6a059}{%
+           family={Swartz},
+           familyi={S\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{fullhash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{fullhashraw}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{bibnamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorbibnamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authornamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorfullhash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorfullhashraw}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper evaluates quarterback performance in the National Football League. With the availability of player tracking data, there exists the capability to assess various options that are available to quarterbacks and the expected points gained resulting from each option. The options available to a quarterback are based on considering multiple frames during a play such that a current option may evolve into new options over time. Our approach also considers the possibility of quarterback running options. With tracking data, the location of receivers on the field and the openness of receivers are measurable quantities which are important considerations in the assessment of quarterback options. Machine learning techniques are then used to estimate the probabilities of success of the passing options and the estimated expected points gained from the options. The estimation procedure also takes into account what may happen after a reception. The quarterback’s observed execution is then measured against the optimal available option.}
+      \field{journaltitle}{AStA Advances in Statistical Analysis}
+      \field{month}{5}
+      \field{title}{Quarterback evaluation in the national football league using tracking data}
+      \field{volume}{107}
+      \field{year}{2021}
+      \verb{doi}
+      \verb 10.1007/s10182-021-00406-8
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/2Z3PSZCB/Reyers and Swartz - 2021 - Quarterback evaluation in the national football league using tracking data.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{ribeiro_why_2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9203dc724f298030e81ba470feb309af}{%
+           family={Ribeiro},
+           familyi={R\bibinitperiod},
+           given={Marco\bibnamedelima Tulio},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b9694812f0dc77974d99bb875a76d48}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9ab8ac486d7f85ac914b1a8e51e512b}{%
+           family={Guestrin},
+           familyi={G\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{fullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{fullhashraw}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{bibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorbibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authornamehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{authorfullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorfullhashraw}{70906198418f30a779bc9bda0f6ae1f1}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Despite widespread adoption, machine learning models remain mostly black boxes. Understanding the reasons behind predictions is, however, quite important in assessing trust, which is fundamental if one plans to take action based on a prediction, or when choosing whether to deploy a new model. Such understanding also provides insights into the model, which can be used to transform an untrustworthy model or prediction into a trustworthy one. In this work, we propose LIME, a novel explanation technique that explains the predictions of any classifier in an interpretable and faithful manner, by learning an interpretable model locally around the prediction. We also propose a method to explain models by presenting representative individual predictions and their explanations in a non-redundant way, framing the task as a submodular optimization problem. We demonstrate the flexibility of these methods by explaining different models for text (e.g. random forests) and image classification (e.g. neural networks). We show the utility of explanations via novel experiments, both simulated and with human subjects, on various scenarios that require trust: deciding if one should trust a prediction, choosing between models, improving an untrustworthy classifier, and identifying why a classifier should not be trusted.}
+      \field{month}{8}
+      \field{note}{arXiv:1602.04938 [cs]}
+      \field{shorttitle}{"{Why} {Should} {I} {Trust} {You}?}
+      \field{title}{"{Why} {Should} {I} {Trust} {You}?": {Explaining} the {Predictions} of {Any} {Classifier}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1602.04938
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:/Users/elisabethmillington/Zotero/storage/SLZ6W6NA/Ribeiro et al. - 2016 - Why Should I Trust You Explaining the Predictions of Any Classifier.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/2VN9Z36F/1602.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1602.04938
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1602.04938
+      \endverb
+      \keyw{Computer Science - Artificial Intelligence,Computer Science - Machine Learning,Statistics - Machine Learning}
+    \endentry
+    \entry{wolfson_quarterback_2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fe1fdaea40c3ebf4ecf87b128df3322a}{%
+           family={Wolfson},
+           familyi={W\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9c59635c2df63d4f077d73c76fed098b}{%
+           family={Addona},
+           familyi={A\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55d1e1046ebab5887002b3bada45637c}{%
+           family={Schmicker},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima H},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{04335ddc38311157cc559395dba130e6}
+      \strng{fullhash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{fullhashraw}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{bibnamehash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authorbibnamehash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authornamehash}{04335ddc38311157cc559395dba130e6}
+      \strng{authorfullhash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authorfullhashraw}{3a203afb58cae1dad9e859ffff014f25}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1559-0410}
+      \field{journaltitle}{Journal of Quantitative Analysis in Sports}
+      \field{month}{1}
+      \field{number}{3}
+      \field{shorttitle}{The {Quarterback} {Prediction} {Problem}}
+      \field{title}{The {Quarterback} {Prediction} {Problem}: {Forecasting} the {Performance} of {College} {Quarterbacks} {Selected} in the {NFL} {Draft}}
+      \field{urlday}{26}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{7}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.2202/1559-0410.1302
+      \endverb
+      \verb{urlraw}
+      \verb https://www.degruyter.com/document/doi/10.2202/1559-0410.1302/html
+      \endverb
+      \verb{url}
+      \verb https://www.degruyter.com/document/doi/10.2202/1559-0410.1302/html
+      \endverb
+    \endentry
+    \entry{wright_ranger_2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7399da7b4ddc8a296c76a674449379b1}{%
+           family={Wright},
+           familyi={W\bibinitperiod},
+           given={Marvin\bibnamedelima N.},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=daec89228c456c1e0eacf8483514a38d}{%
+           family={Ziegler},
+           familyi={Z\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{fullhash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{fullhashraw}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{bibnamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorbibnamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authornamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorfullhash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorfullhashraw}{2e1cc7169446509d88adae5793dd04cf}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1548-7660}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{number}{1}
+      \field{shorttitle}{\textbf{ranger}}
+      \field{title}{\textbf{ranger} : {A} {Fast} {Implementation} of {Random} {Forests} for {High} {Dimensional} {Data} in \textit{{C}++} and \textit{{R}}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{77}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.18637/jss.v077.i01
+      \endverb
+      \verb{file}
+      \verb Full Text:/Users/elisabethmillington/Zotero/storage/RX982RUP/Wright and Ziegler - 2017 - ranger A Fast Implementation of Random Forests for High Dimensional Data in C++ and.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://www.jstatsoft.org/v77/i01/
+      \endverb
+      \verb{url}
+      \verb http://www.jstatsoft.org/v77/i01/
+      \endverb
+    \endentry
+    \entry{yurko_nflwar_2018}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cd566bf851aa0979c69246c71d916efc}{%
+           family={Yurko},
+           familyi={Y\bibinitperiod},
+           given={Ronald},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0aba9a1e7b0421994201459d232fce3b}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81ef8494145c442bb664d35fd1acf356}{%
+           family={Horowitz},
+           familyi={H\bibinitperiod},
+           given={Maksim},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{c5005f8f097e4e515e0f845213f3dc4d}
+      \strng{fullhash}{16c209b946f38de5f0e6608171b08039}
+      \strng{fullhashraw}{16c209b946f38de5f0e6608171b08039}
+      \strng{bibnamehash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authorbibnamehash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authornamehash}{c5005f8f097e4e515e0f845213f3dc4d}
+      \strng{authorfullhash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authorfullhashraw}{16c209b946f38de5f0e6608171b08039}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Unlike other major professional sports, American football lacks comprehensive statistical ratings for player evaluation that are both reproducible and easily interpretable in terms of game outcomes. Existing methods for player evaluation in football depend heavily on proprietary data, are not reproducible, and lag behind those of other major sports. We present four contributions to the study of football statistics in order to address these issues. First, we develop the R package nflscrapR to provide easy access to publicly available play-by-play data from the National Football League (NFL) dating back to 2009. Second, we introduce a novel multinomial logistic regression approach for estimating the expected points for each play. Third, we use the expected points as input into a generalized additive model for estimating the win probability for each play. Fourth, we introduce our nflWAR framework, using multilevel models to isolate the contributions of individual offensive skill players, and providing estimates for their individual wins above replacement (WAR). We estimate the uncertainty in each player's WAR through a resampling approach specifically designed for football, and we present these results for the 2017 NFL season. We discuss how our reproducible WAR framework, built entirely on publicly available data, can be easily extended to estimate WAR for players at any position, provided that researchers have access to data specifying which players are on the field during each play. Finally, we discuss the potential implications of this work for NFL teams.}
+      \field{annotation}{Comment: 43 pages, 21 figures, presented at NESSIS 2017}
+      \field{month}{7}
+      \field{note}{arXiv:1802.00998 [stat]}
+      \field{shorttitle}{{nflWAR}}
+      \field{title}{{nflWAR}: {A} {Reproducible} {Method} for {Offensive} {Player} {Evaluation} in {Football}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1802.00998
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/5LTUQGZ8/Yurko et al. - 2018 - nflWAR A Reproducible Method for Offensive Player Evaluation in Football.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/2MG5T7I6/1802.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1802.00998
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1802.00998
+      \endverb
+      \keyw{Statistics - Applications}
+    \endentry
+  \enddatalist
+  \datalist[entry]{apa/global//global/global/global}
+    \entry{albert_jump_2019}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7b992f9b263a052990e5bbdce4660b75}{%
+           family={Albert},
+           familyi={A\bibinitperiod},
+           given={Laura\bibnamedelima A.},
+           giveni={L\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0567396dece0afde1c47edc68e70b6b1}{%
+           family={Angelis},
+           familyi={A\bibinitperiod},
+           given={John\bibnamedelima N.},
+           giveni={J\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{fullhash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{fullhashraw}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{bibnamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorbibnamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authornamehash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorfullhash}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \strng{authorfullhashraw}{1f41d4fba4c55f3c3e93d7e684b0ac2e}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Quarterback performance can be difficult to rank, and much effort has been spent in creating new rating systems. However, the input statistics for such ratings are subject to randomness and factors outside the quarterback's control. To investigate this variance, we perform a sensitivity analysis of three quarterback rating statistics: the Traditional 1971 rating by Smith, the Burke, and the Wages of Wins ratings. The comparisons are made at the team level for the 32 NFL teams from 2002-2015, thus giving each case an even 16 games. We compute quarterback ratings for each offense with 1-5 additional touchdowns, 1-5 fewer interceptions, 1-5 additional sacks, and a 1-5 percent increase in the passing completion rate. Our sensitivity analysis provides insight into whether an elite passing team could seem mediocre or vice versa based on random outcomes. The results indicate that the Traditional rating is the most sensitive statistic with respect to touchdowns, interceptions, and completions, whereas the Burke rating is most sensitive to sacks. The analysis suggests that team passing offense rankings are highly sensitive to aspects of football that are out of the quarterback's hands (e.g., deflected passes that lead to interceptions). Thus, on the margins, we show arguments about whether a specific quarterback has entered the elite or remains mediocre are irrelevant.}
+      \field{month}{10}
+      \field{note}{arXiv:1910.13347 [stat]}
+      \field{shorttitle}{Jump balls, rating falls, and elite status}
+      \field{title}{Jump balls, rating falls, and elite status: {A} sensitivity analysis of three quarterback rating statistics}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2019}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1910.13347
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/LKBDZKIB/Albert and Angelis - 2019 - Jump balls, rating falls, and elite status A sensitivity analysis of three quarterback rating stati.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/LVIHFBUP/1910.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1910.13347
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1910.13347
+      \endverb
+      \keyw{Statistics - Applications,Statistics - Other Statistics}
+    \endentry
+    \entry{allen_age_2014}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=480933c75a1f8b2435d23b8a10cb37eb}{%
+           family={Allen},
+           familyi={A\bibinitperiod},
+           given={Sian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=bd69035604c5a9dadaeda90a7ece0299}{%
+           family={Hopkins},
+           familyi={H\bibinitperiod},
+           given={Will},
+           giveni={W\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{fullhash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{fullhashraw}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{bibnamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorbibnamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authornamehash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorfullhash}{5a397cb288afb1102a3b0d183ff73de5}
+      \strng{authorfullhashraw}{5a397cb288afb1102a3b0d183ff73de5}
+      \field{sortinit}{A}
+      \field{sortinithash}{2f401846e2029bad6b3ecc16d50031e2}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Knowledge of the age at which elite athletes achieve peak performance could provide important information for long-term athlete development programmes, event selection and strategic decisions regarding resource allocation. The objective of this study was to systematically review published estimates of age of peak performance of elite athletes in the twenty-first century. We searched SPORTDiscus, PubMed and Google Scholar for studies providing estimates of age of peak performance. Here we report estimates as means only for top (international senior) athletes. Estimates were assigned to three event-type categories on the basis of the predominant attributes required for success in the given event (explosive power/sprint, endurance, mixed/skill) and then plotted by event duration for analysis of trends. For both sexes, linear trends reasonably approximated the relationships between event duration and estimates of age of peak performance for explosive power/sprint events and for endurance events. In explosive power/sprint events, estimates decreased with increasing event duration, ranging from {\textasciitilde}27 years (athletics throws, {\textasciitilde}1-5 s) to {\textasciitilde}20 years (swimming, {\textasciitilde}21-245 s). Conversely, estimates for endurance events increased with increasing event duration, ranging from {\textasciitilde}20 years (swimming, {\textasciitilde}2-15 min) to {\textasciitilde}39 years (ultra-distance cycling, {\textasciitilde}27-29 h). There was little difference in estimates of peak age for these event types between men and women. Estimations of the age of peak performance for athletes specialising in specific events and of event durations that may best suit talent identification of athletes can be obtained from the equations of the linear trends. There were insufficient data to investigate trends for mixed/skill events. Differences in the attributes required for success in different sporting events likely contribute to the wide range of peak-performance ages of elite athletes. Understanding the relationships between age of peak competitive performance and event duration should be useful for tracking athlete progression and talent identification.}
+      \field{journaltitle}{Sports medicine (Auckland, N.Z.)}
+      \field{month}{8}
+      \field{shorttitle}{Age of {Peak} {Competitive} {Performance} of {Elite} {Athletes}}
+      \field{title}{Age of {Peak} {Competitive} {Performance} of {Elite} {Athletes}: {A} {Systematic} {Review}}
+      \field{volume}{44}
+      \field{year}{2014}
+      \verb{doi}
+      \verb 10.1007/s40279-014-0239-x
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/PQWG65VV/Allen and Hopkins - 2014 - Age of Peak Competitive Performance of Elite Athletes A Systematic Review.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{bradbury_peak_2009}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=92f40647e7e5b683781f5489550285b2}{%
+           family={Bradbury},
+           familyi={B\bibinitperiod},
+           given={John\bibnamedelima Charles},
+           giveni={J\bibinitperiod\bibinitdelim C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{fullhash}{92f40647e7e5b683781f5489550285b2}
+      \strng{fullhashraw}{92f40647e7e5b683781f5489550285b2}
+      \strng{bibnamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorbibnamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authornamehash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorfullhash}{92f40647e7e5b683781f5489550285b2}
+      \strng{authorfullhashraw}{92f40647e7e5b683781f5489550285b2}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{0264-0414, 1466-447X}
+      \field{journaltitle}{Journal of Sports Sciences}
+      \field{month}{4}
+      \field{number}{6}
+      \field{shorttitle}{Peak athletic performance and ageing}
+      \field{title}{Peak athletic performance and ageing: {Evidence} from baseball}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{27}
+      \field{year}{2009}
+      \field{urldateera}{ce}
+      \field{pages}{599\bibrangedash 610}
+      \range{pages}{12}
+      \verb{doi}
+      \verb 10.1080/02640410802691348
+      \endverb
+      \verb{urlraw}
+      \verb http://www.tandfonline.com/doi/abs/10.1080/02640410802691348
+      \endverb
+      \verb{url}
+      \verb http://www.tandfonline.com/doi/abs/10.1080/02640410802691348
+      \endverb
+    \endentry
+    \entry{breiman_random_2001}{article}{}{}
+      \name{author}{1}{}{%
+        {{un=0,uniquepart=base,hash=132b7100417675d55d5d4d8b244f7a34}{%
+           family={Breiman},
+           familyi={B\bibinitperiod},
+           given={Leo},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{fullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{bibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorbibnamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authornamehash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhash}{132b7100417675d55d5d4d8b244f7a34}
+      \strng{authorfullhashraw}{132b7100417675d55d5d4d8b244f7a34}
+      \field{sortinit}{B}
+      \field{sortinithash}{d7095fff47cda75ca2589920aae98399}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Random forests are a combination of tree predictors such that each tree depends on the values of a random vector sampled independently and with the same distribution for all trees in the forest. The generalization error for forests converges a.s. to a limit as the number of trees in the forest becomes large. The generalization error of a forest of tree classifiers depends on the strength of the individual trees in the forest and the correlation between them. Using a random selection of features to split each node yields error rates that compare favorably to Adaboost (Y. Freund \& R. Schapire, Machine Learning: Proceedings of the Thirteenth International conference, ***, 148–156), but are more robust with respect to noise. Internal estimates monitor error, strength, and correlation and these are used to show the response to increasing the number of features used in the splitting. Internal estimates are also used to measure variable importance. These ideas are also applicable to regression.}
+      \field{issn}{1573-0565}
+      \field{journaltitle}{Machine Learning}
+      \field{month}{10}
+      \field{number}{1}
+      \field{title}{Random {Forests}}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{45}
+      \field{year}{2001}
+      \field{urldateera}{ce}
+      \field{pages}{5\bibrangedash 32}
+      \range{pages}{28}
+      \verb{doi}
+      \verb 10.1023/A:1010933404324
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/MNWSWN39/Breiman - 2001 - Random Forests.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1023/A:1010933404324
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1023/A:1010933404324
+      \endverb
+      \keyw{classification,ensemble,regression}
+    \endentry
+    \entry{carl_nflfastr_2026}{misc}{}{}
+      \name{author}{8}{}{%
+        {{un=0,uniquepart=base,hash=58c758ceef6bc5dba98ac5c160c669d2}{%
+           family={Carl},
+           familyi={C\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a33ceb69c9f79183885717382631150d}{%
+           family={Baldwin},
+           familyi={B\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da527238633a6f41aaf488f0e4b93d4c}{%
+           family={Sharpe},
+           familyi={S\bibinitperiod},
+           given={Lee},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81ef8494145c442bb664d35fd1acf356}{%
+           family={Horowitz},
+           familyi={H\bibinitperiod},
+           given={Maksim},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a27a39770a5ca41a8d463f79d12d7af5}{%
+           family={Yurko},
+           familyi={Y\bibinitperiod},
+           given={Ron},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0aba9a1e7b0421994201459d232fce3b}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=ae78df57ad50d8f601ae741f8e553737}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={Tan},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8452f51dd074734e47bec087ab5ecad0}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{b2aeb6f579132a90362f8b55b1f1674e}
+      \strng{fullhash}{7a84448e8487269132a4a22074727ec2}
+      \strng{fullhashraw}{7a84448e8487269132a4a22074727ec2}
+      \strng{bibnamehash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authorbibnamehash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authornamehash}{b2aeb6f579132a90362f8b55b1f1674e}
+      \strng{authorfullhash}{7a84448e8487269132a4a22074727ec2}
+      \strng{authorfullhashraw}{7a84448e8487269132a4a22074727ec2}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A set of functions to access National Football League play-by-play data from {<}https://www.nfl.com/{>}.}
+      \field{month}{2}
+      \field{shorttitle}{{nflfastR}}
+      \field{title}{{nflfastR}: {Functions} to {Efficiently} {Access} {NFL} {Play} by {Play} {Data}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cran.r-project.org/web/packages/nflfastR/index.html
+      \endverb
+      \verb{url}
+      \verb https://cran.r-project.org/web/packages/nflfastR/index.html
+      \endverb
+      \keyw{SportsAnalytics}
+    \endentry
+    \entry{craig_predicting_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=1a46d87183d8925dea7cc44c753ceee6}{%
+           family={Craig},
+           familyi={C\bibinitperiod},
+           given={J.\bibnamedelimi Dean},
+           giveni={J\bibinitperiod\bibinitdelim D\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=f17940a3bb95ba56f01100248754237d}{%
+           family={Winchester},
+           familyi={W\bibinitperiod},
+           given={Niven},
+           giveni={N\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \list{publisher}{1}{%
+        {Elsevier}%
+      }
+      \strng{namehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{fullhash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{fullhashraw}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{bibnamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorbibnamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authornamehash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorfullhash}{746303c5ae69f086b46e3461ab9847cf}
+      \strng{authorfullhashraw}{746303c5ae69f086b46e3461ab9847cf}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We use college football data and, in some cases, ESPN scout grades to estimate (1) attributes that are likely to result in a college quarterback being selected by a national football league (NFL) team, and (2) the performance of rookie quarterbacks in the NFL. We find that both college passing and rushing ability are significantly correlated with NFL selection, with strong passing ability the most important trait for making the NFL. Among quarterbacks selected for the NFL, college rushing ability is significantly correlated with NFL performance, but college passing ability is not. College rushing ability is also a significant determinant of NFL performance when scout grades are included as an explanatory variable. We conclude that rushing prowess is the key determinant of the NFL success of quarterbacks with sufficient passing skills to warrant NFL selection. Our findings also indicate that scouts systematically undervalue rushing ability when assessing the NFL potential of college quarterbacks.}
+      \field{journaltitle}{European Journal of Operational Research}
+      \field{number}{2}
+      \field{title}{Predicting the national football league potential of college quarterbacks}
+      \field{urlday}{26}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{295}
+      \field{year}{2021}
+      \field{urldateera}{ce}
+      \field{pages}{733\bibrangedash 743}
+      \range{pages}{11}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/JK8WHK2B/v295y2021i2p733-743.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://ideas.repec.org//a/eee/ejores/v295y2021i2p733-743.html
+      \endverb
+      \verb{url}
+      \verb https://ideas.repec.org//a/eee/ejores/v295y2021i2p733-743.html
+      \endverb
+      \keyw{Multivariate regression analysis,OR in sports,Selection}
+    \endentry
+    \entry{ho_nflreadr_2025}{misc}{}{}
+      \name{author}{7}{}{%
+        {{un=0,uniquepart=base,hash=ae78df57ad50d8f601ae741f8e553737}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={Tan},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=58c758ceef6bc5dba98ac5c160c669d2}{%
+           family={Carl},
+           familyi={C\bibinitperiod},
+           given={Sebastian},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=8452f51dd074734e47bec087ab5ecad0}{%
+           family={Edwards},
+           familyi={E\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=a33ceb69c9f79183885717382631150d}{%
+           family={Baldwin},
+           familyi={B\bibinitperiod},
+           given={Ben},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b6a0d5c5eadff11a9d6a62026d61af6f}{%
+           family={Mock},
+           familyi={M\bibinitperiod},
+           given={Thomas},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da527238633a6f41aaf488f0e4b93d4c}{%
+           family={Sharpe},
+           familyi={S\bibinitperiod},
+           given={Lee},
+           giveni={L\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9d1369a1f4c41cab5e6aceecd5dd9b88}{%
+           family={Rajaram},
+           familyi={R\bibinitperiod},
+           given={Pranav},
+           giveni={P\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{155aea3991e71ee101dd3aee894dc33f}
+      \strng{fullhash}{d0b325252a368a89982a661e79763cc5}
+      \strng{fullhashraw}{d0b325252a368a89982a661e79763cc5}
+      \strng{bibnamehash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authorbibnamehash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authornamehash}{155aea3991e71ee101dd3aee894dc33f}
+      \strng{authorfullhash}{d0b325252a368a89982a661e79763cc5}
+      \strng{authorfullhashraw}{d0b325252a368a89982a661e79763cc5}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{A minimal package for downloading data from 'GitHub' repositories of the 'nflverse' project.}
+      \field{month}{9}
+      \field{shorttitle}{nflreadr}
+      \field{title}{nflreadr: {Download} 'nflverse' {Data}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{year}{2025}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://cran.r-project.org/web/packages/nflreadr/index.html
+      \endverb
+      \verb{url}
+      \verb https://cran.r-project.org/web/packages/nflreadr/index.html
+      \endverb
+      \keyw{SportsAnalytics}
+    \endentry
+    \entry{hughes_positional_2015}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=08bd1175d239b363007183ef4ce2f003}{%
+           family={Hughes},
+           familyi={H\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81e66c451c94007c4f80cdb28035aa18}{%
+           family={Koedel},
+           familyi={K\bibinitperiod},
+           given={Cory},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=1e8647d65e6ed479cfd05219fd9e31d6}{%
+           family={Price},
+           familyi={P\bibinitperiod},
+           given={Joshua\bibnamedelima A.},
+           giveni={J\bibinitperiod\bibinitdelim A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {EN}%
+      }
+      \list{publisher}{1}{%
+        {SAGE Publications}%
+      }
+      \strng{namehash}{6fa5dd34f35ee0dc9ef5ac67af708a37}
+      \strng{fullhash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{fullhashraw}{dbec9e3e835f65f528bda98381825efc}
+      \strng{bibnamehash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authorbibnamehash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authornamehash}{6fa5dd34f35ee0dc9ef5ac67af708a37}
+      \strng{authorfullhash}{dbec9e3e835f65f528bda98381825efc}
+      \strng{authorfullhashraw}{dbec9e3e835f65f528bda98381825efc}
+      \field{sortinit}{H}
+      \field{sortinithash}{23a3aa7c24e56cfa16945d55545109b5}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{We empirically estimate positional “wins above replacement” (WAR) in the National Football League (NFL). Positional WAR measures the value of players in the NFL, by position, in terms of generating wins. WAR is a commonly used metric to evaluate individual players in professional baseball and basketball in the United States, but to the best of our knowledge, this is the first study to construct WAR measures for American football. A key challenge in constructing these measures is that individual statistics for many football players are not as well developed as in baseball and basketball. Related to this point, the productivity of individual football players, perhaps more than players in any other major sport, is highly dependent on context. We circumvent issues related to measuring productivity for individual players by constructing WAR measures at the position rather than individual level. The identifying variation that we leverage in our study is generated by arguably exogenous player injuries and suspensions. Using data from three seasons and all 32 NFL teams, we show that the most valuable positions in the NFL are quarterback, wide receiver, tight end/fullback, and offensive tackle. Perhaps our most surprising finding is that positional WAR for all positions on the defensive side of the football is zero.}
+      \field{issn}{1527-0025}
+      \field{journaltitle}{Journal of Sports Economics}
+      \field{month}{8}
+      \field{number}{6}
+      \field{title}{Positional {WAR} in the {National} {Football} {League}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{16}
+      \field{year}{2015}
+      \field{urldateera}{ce}
+      \field{pages}{597\bibrangedash 613}
+      \range{pages}{17}
+      \verb{doi}
+      \verb 10.1177/1527002515580931
+      \endverb
+      \verb{file}
+      \verb SAGE PDF Full Text:/Users/elisabethmillington/Zotero/storage/FI7HX8ZN/Hughes et al. - 2015 - Positional WAR in the National Football League.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1177/1527002515580931
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1177/1527002515580931
+      \endverb
+    \endentry
+    \entry{katz_how_2016}{misc}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=fa0d11d8e7714799e8e056e4cbafc0f1}{%
+           family={Katz},
+           familyi={K\bibinitperiod},
+           given={Sharon},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=b3a1a7a3009dab9fe12a79c9d87c4951}{%
+           family={Burke},
+           familyi={B\bibinitperiod},
+           given={Brian},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{fullhash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{fullhashraw}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{bibnamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorbibnamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authornamehash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorfullhash}{855640d5314f3975fe10eb01c6711c9a}
+      \strng{authorfullhashraw}{855640d5314f3975fe10eb01c6711c9a}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Although not perfect, the metric incorporates all of a quarterback's contributions. Check out what goes into the computations.}
+      \field{journaltitle}{ESPN.com}
+      \field{month}{9}
+      \field{shorttitle}{How is {Total} {QBR} calculated?}
+      \field{title}{How is {Total} {QBR} calculated? {We} explain our quarterback rating}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/YCENPFYA/how-is-total-qbr-calculated-we-explain-our-quarterback-rating.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.espn.com/blog/statsinfo/post/_/id/123701/how-is-total-qbr-calculated-we-explain-our-quarterback-rating
+      \endverb
+      \verb{url}
+      \verb https://www.espn.com/blog/statsinfo/post/_/id/123701/how-is-total-qbr-calculated-we-explain-our-quarterback-rating
+      \endverb
+    \endentry
+    \entry{lin_random_2006}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=83462145d1960e68e830e4b0dd4314ef}{%
+           family={Lin},
+           familyi={L\bibinitperiod},
+           given={Yi},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=4f21b7c0154e88b51e06880a7636b54f}{%
+           family={Jeon},
+           familyi={J\bibinitperiod},
+           given={Yongho},
+           giveni={Y\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {Taylor \& Francis}%
+      }
+      \strng{namehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{fullhash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{fullhashraw}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{bibnamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorbibnamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authornamehash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorfullhash}{5578a9ab9ab72aecfd31a46cf845d294}
+      \strng{authorfullhashraw}{5578a9ab9ab72aecfd31a46cf845d294}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{In this article we study random forests through their connection with a new framework of adaptive nearest-neighbor methods. We introduce a concept of potential nearest neighbors (k-PNNs) and show that random forests can be viewed as adaptively weighted k-PNN methods. Various aspects of random forests can be studied from this perspective. We study the effect of terminal node sizes on the prediction accuracy of random forests. We further show that random forests with adaptive splitting schemes assign weights to k-PNNs in a desirable way: for the estimation at a given target point, these random forests assign voting weights to the k-PNNs of the target point according to the local importance of different input variables. We propose a new simple splitting scheme that achieves desirable adaptivity in a straightforward fashion. This simple scheme can be combined with existing algorithms. The resulting algorithm is computationally faster and gives comparable results. Other possible aspects of random forests, such as using linear combinations in splitting, are also discussed. Simulations and real datasets are used to illustrate the results.}
+      \field{issn}{0162-1459}
+      \field{journaltitle}{Journal of the American Statistical Association}
+      \field{month}{6}
+      \field{note}{\_eprint: https://doi.org/10.1198/016214505000001230}
+      \field{number}{474}
+      \field{title}{Random {Forests} and {Adaptive} {Nearest} {Neighbors}}
+      \field{urlday}{25}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{101}
+      \field{year}{2006}
+      \field{urldateera}{ce}
+      \field{pages}{578\bibrangedash 590}
+      \range{pages}{13}
+      \verb{doi}
+      \verb 10.1198/016214505000001230
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/TM8YAM34/Lin and Jeon - 2006 - Random Forests and Adaptive Nearest Neighbors.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1198/016214505000001230
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1198/016214505000001230
+      \endverb
+      \keyw{Adaptive estimation,Boosting,Classification trees,Randomized trees,Regression trees}
+    \endentry
+    \entry{morvant_effects_2021}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=483e3d8fac094c6f2dd776bc5d96c975}{%
+           family={Morvant},
+           familyi={M\bibinitperiod},
+           given={Brett},
+           giveni={B\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=724cd2eb78df88bfb755edc4841dec8c}{%
+           family={Heintz},
+           familyi={H\bibinitperiod},
+           given={Elizabeth},
+           giveni={E\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=2a39f1b03d9a8730998c667108ac71fe}{%
+           family={Foreman},
+           familyi={F\bibinitperiod},
+           given={Jeremy},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{80dfa18e85511f3b8a44fb1206dc42f9}
+      \strng{fullhash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{fullhashraw}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{bibnamehash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authorbibnamehash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authornamehash}{80dfa18e85511f3b8a44fb1206dc42f9}
+      \strng{authorfullhash}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \strng{authorfullhashraw}{b4a928114c1d87b43f6e4f6740eb3ba5}
+      \field{sortinit}{M}
+      \field{sortinithash}{4625c616857f13d17ce56f7d4f97d451}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Background: Long-distance travel is common for professional athletes; thus, the impact of jet-lag on athletic performance is a relevant topic. Additionally, older individuals take longer to recover from exercise and post-travel fatigue; therefore, it is likely that age and travel affect performance. Objective: The purpose of this study is to investigate the effects of age and travel on NFL quarterback performance. Method: A correlational research design is used to examine the effects of age and travel on NFL quarterback performance. Data were collected from pro-football-reference.com. Quarterback ratings from the 2018 NFL season are analyzed with age, distance traveled, season week, and weeks since the team’s bye week. The interaction of age and distance is also included to examine the impact of the age-distance relationship on performance. Regression analysis is used to predict quarterback ratings. Results: Season week (p = 0.04), weeks since a bye week (p = 0.041), and distance traveled (p = 0.031) have negative effects on quarterback ratings. The age-performance relationship in NFL quarterbacks is non-linear (p = 0.018), with quarterback performance decreasing during an athlete’s 20s and then increasing during an athlete’s 30s. Additionally, ratings of younger quarterbacks decrease with farther distances traveled, while the ratings of older quarterbacks increase with farther distances traveled (p = 0.072). Conclusions: Differences in performance by age with travel may be the result of different severities of jet-lag symptoms experienced by younger and older quarterbacks, as well differences in strategies for managing post-travel fatigue by athletes of different ages.}
+      \field{journaltitle}{International Journal of Kinesiology and Sports Science}
+      \field{month}{1}
+      \field{shorttitle}{Effects of {Age} and {Travel} on {National} {Football} {League} {Quarterback} {Performance}}
+      \field{title}{Effects of {Age} and {Travel} on {National} {Football} {League} {Quarterback} {Performance}: {A} {Correlational} {Study}}
+      \field{volume}{9}
+      \field{year}{2021}
+      \field{pages}{45}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.7575/aiac.ijkss.v.9n.1p.45
+      \endverb
+    \endentry
+    \entry{noauthor_pro_nodate}{misc}{}{}
+      \list{language}{1}{%
+        {en}%
+      }
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labeldatesource}{nodate}
+      \field{labeltitlesource}{title}
+      \field{abstract}{Complete source for pro football history including complete player, team, and league stats, awards, records, leaders, rookies and scores.}
+      \field{journaltitle}{Pro-Football-Reference.com}
+      \field{title}{Pro {Football} {Stats}, {History}, {Scores}, {Standings}, {Playoffs}, {Schedule} \& {Records}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{urldateera}{ce}
+      \verb{file}
+      \verb Snapshot:/Users/elisabethmillington/Zotero/storage/3SBBSV4E/www.pro-football-reference.com.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb https://www.pro-football-reference.com/
+      \endverb
+      \verb{url}
+      \verb https://www.pro-football-reference.com/
+      \endverb
+    \endentry
+    \entry{reyers_quarterback_2021}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=baa7250f8c0174a5d56daef0e1e04421}{%
+           family={Reyers},
+           familyi={R\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=da14b7de6580b87b5202d02602a6a059}{%
+           family={Swartz},
+           familyi={S\bibinitperiod},
+           given={Tim},
+           giveni={T\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{fullhash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{fullhashraw}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{bibnamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorbibnamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authornamehash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorfullhash}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \strng{authorfullhashraw}{2bc11e78d155058f65dc36f4b7d2acfa}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{abstract}{This paper evaluates quarterback performance in the National Football League. With the availability of player tracking data, there exists the capability to assess various options that are available to quarterbacks and the expected points gained resulting from each option. The options available to a quarterback are based on considering multiple frames during a play such that a current option may evolve into new options over time. Our approach also considers the possibility of quarterback running options. With tracking data, the location of receivers on the field and the openness of receivers are measurable quantities which are important considerations in the assessment of quarterback options. Machine learning techniques are then used to estimate the probabilities of success of the passing options and the estimated expected points gained from the options. The estimation procedure also takes into account what may happen after a reception. The quarterback’s observed execution is then measured against the optimal available option.}
+      \field{journaltitle}{AStA Advances in Statistical Analysis}
+      \field{month}{5}
+      \field{title}{Quarterback evaluation in the national football league using tracking data}
+      \field{volume}{107}
+      \field{year}{2021}
+      \verb{doi}
+      \verb 10.1007/s10182-021-00406-8
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/2Z3PSZCB/Reyers and Swartz - 2021 - Quarterback evaluation in the national football league using tracking data.pdf:application/pdf
+      \endverb
+    \endentry
+    \entry{ribeiro_why_2016}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=9203dc724f298030e81ba470feb309af}{%
+           family={Ribeiro},
+           familyi={R\bibinitperiod},
+           given={Marco\bibnamedelima Tulio},
+           giveni={M\bibinitperiod\bibinitdelim T\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0b9694812f0dc77974d99bb875a76d48}{%
+           family={Singh},
+           familyi={S\bibinitperiod},
+           given={Sameer},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=c9ab8ac486d7f85ac914b1a8e51e512b}{%
+           family={Guestrin},
+           familyi={G\bibinitperiod},
+           given={Carlos},
+           giveni={C\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{fullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{fullhashraw}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{bibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorbibnamehash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authornamehash}{62dda78fe1497685b6e2c1e1adb1ed32}
+      \strng{authorfullhash}{70906198418f30a779bc9bda0f6ae1f1}
+      \strng{authorfullhashraw}{70906198418f30a779bc9bda0f6ae1f1}
+      \field{sortinit}{R}
+      \field{sortinithash}{5e1c39a9d46ffb6bebd8f801023a9486}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Despite widespread adoption, machine learning models remain mostly black boxes. Understanding the reasons behind predictions is, however, quite important in assessing trust, which is fundamental if one plans to take action based on a prediction, or when choosing whether to deploy a new model. Such understanding also provides insights into the model, which can be used to transform an untrustworthy model or prediction into a trustworthy one. In this work, we propose LIME, a novel explanation technique that explains the predictions of any classifier in an interpretable and faithful manner, by learning an interpretable model locally around the prediction. We also propose a method to explain models by presenting representative individual predictions and their explanations in a non-redundant way, framing the task as a submodular optimization problem. We demonstrate the flexibility of these methods by explaining different models for text (e.g. random forests) and image classification (e.g. neural networks). We show the utility of explanations via novel experiments, both simulated and with human subjects, on various scenarios that require trust: deciding if one should trust a prediction, choosing between models, improving an untrustworthy classifier, and identifying why a classifier should not be trusted.}
+      \field{month}{8}
+      \field{note}{arXiv:1602.04938 [cs]}
+      \field{shorttitle}{"{Why} {Should} {I} {Trust} {You}?}
+      \field{title}{"{Why} {Should} {I} {Trust} {You}?": {Explaining} the {Predictions} of {Any} {Classifier}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2016}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1602.04938
+      \endverb
+      \verb{file}
+      \verb Preprint PDF:/Users/elisabethmillington/Zotero/storage/SLZ6W6NA/Ribeiro et al. - 2016 - Why Should I Trust You Explaining the Predictions of Any Classifier.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/2VN9Z36F/1602.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1602.04938
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1602.04938
+      \endverb
+      \keyw{Computer Science - Artificial Intelligence,Computer Science - Machine Learning,Statistics - Machine Learning}
+    \endentry
+    \entry{wolfson_quarterback_2011}{article}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=fe1fdaea40c3ebf4ecf87b128df3322a}{%
+           family={Wolfson},
+           familyi={W\bibinitperiod},
+           given={Julian},
+           giveni={J\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=9c59635c2df63d4f077d73c76fed098b}{%
+           family={Addona},
+           familyi={A\bibinitperiod},
+           given={Vittorio},
+           giveni={V\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=55d1e1046ebab5887002b3bada45637c}{%
+           family={Schmicker},
+           familyi={S\bibinitperiod},
+           given={Robert\bibnamedelima H},
+           giveni={R\bibinitperiod\bibinitdelim H\bibinitperiod},
+           givenun=0}}%
+      }
+      \strng{namehash}{04335ddc38311157cc559395dba130e6}
+      \strng{fullhash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{fullhashraw}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{bibnamehash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authorbibnamehash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authornamehash}{04335ddc38311157cc559395dba130e6}
+      \strng{authorfullhash}{3a203afb58cae1dad9e859ffff014f25}
+      \strng{authorfullhashraw}{3a203afb58cae1dad9e859ffff014f25}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1559-0410}
+      \field{journaltitle}{Journal of Quantitative Analysis in Sports}
+      \field{month}{1}
+      \field{number}{3}
+      \field{shorttitle}{The {Quarterback} {Prediction} {Problem}}
+      \field{title}{The {Quarterback} {Prediction} {Problem}: {Forecasting} the {Performance} of {College} {Quarterbacks} {Selected} in the {NFL} {Draft}}
+      \field{urlday}{26}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{volume}{7}
+      \field{year}{2011}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.2202/1559-0410.1302
+      \endverb
+      \verb{urlraw}
+      \verb https://www.degruyter.com/document/doi/10.2202/1559-0410.1302/html
+      \endverb
+      \verb{url}
+      \verb https://www.degruyter.com/document/doi/10.2202/1559-0410.1302/html
+      \endverb
+    \endentry
+    \entry{wright_ranger_2017}{article}{}{}
+      \name{author}{2}{}{%
+        {{un=0,uniquepart=base,hash=7399da7b4ddc8a296c76a674449379b1}{%
+           family={Wright},
+           familyi={W\bibinitperiod},
+           given={Marvin\bibnamedelima N.},
+           giveni={M\bibinitperiod\bibinitdelim N\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=daec89228c456c1e0eacf8483514a38d}{%
+           family={Ziegler},
+           familyi={Z\bibinitperiod},
+           given={Andreas},
+           giveni={A\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{language}{1}{%
+        {en}%
+      }
+      \strng{namehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{fullhash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{fullhashraw}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{bibnamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorbibnamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authornamehash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorfullhash}{2e1cc7169446509d88adae5793dd04cf}
+      \strng{authorfullhashraw}{2e1cc7169446509d88adae5793dd04cf}
+      \field{sortinit}{W}
+      \field{sortinithash}{4315d78024d0cea9b57a0c6f0e35ed0d}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{issn}{1548-7660}
+      \field{journaltitle}{Journal of Statistical Software}
+      \field{number}{1}
+      \field{shorttitle}{\textbf{ranger}}
+      \field{title}{\textbf{ranger} : {A} {Fast} {Implementation} of {Random} {Forests} for {High} {Dimensional} {Data} in \textit{{C}++} and \textit{{R}}}
+      \field{urlday}{16}
+      \field{urlmonth}{3}
+      \field{urlyear}{2026}
+      \field{volume}{77}
+      \field{year}{2017}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.18637/jss.v077.i01
+      \endverb
+      \verb{file}
+      \verb Full Text:/Users/elisabethmillington/Zotero/storage/RX982RUP/Wright and Ziegler - 2017 - ranger A Fast Implementation of Random Forests for High Dimensional Data in C++ and.pdf:application/pdf
+      \endverb
+      \verb{urlraw}
+      \verb http://www.jstatsoft.org/v77/i01/
+      \endverb
+      \verb{url}
+      \verb http://www.jstatsoft.org/v77/i01/
+      \endverb
+    \endentry
+    \entry{yurko_nflwar_2018}{misc}{}{}
+      \name{author}{3}{}{%
+        {{un=0,uniquepart=base,hash=cd566bf851aa0979c69246c71d916efc}{%
+           family={Yurko},
+           familyi={Y\bibinitperiod},
+           given={Ronald},
+           giveni={R\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=0aba9a1e7b0421994201459d232fce3b}{%
+           family={Ventura},
+           familyi={V\bibinitperiod},
+           given={Samuel},
+           giveni={S\bibinitperiod},
+           givenun=0}}%
+        {{un=0,uniquepart=base,hash=81ef8494145c442bb664d35fd1acf356}{%
+           family={Horowitz},
+           familyi={H\bibinitperiod},
+           given={Maksim},
+           giveni={M\bibinitperiod},
+           givenun=0}}%
+      }
+      \list{publisher}{1}{%
+        {arXiv}%
+      }
+      \strng{namehash}{c5005f8f097e4e515e0f845213f3dc4d}
+      \strng{fullhash}{16c209b946f38de5f0e6608171b08039}
+      \strng{fullhashraw}{16c209b946f38de5f0e6608171b08039}
+      \strng{bibnamehash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authorbibnamehash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authornamehash}{c5005f8f097e4e515e0f845213f3dc4d}
+      \strng{authorfullhash}{16c209b946f38de5f0e6608171b08039}
+      \strng{authorfullhashraw}{16c209b946f38de5f0e6608171b08039}
+      \field{sortinit}{Y}
+      \field{sortinithash}{fd67ad5a9ef0f7456bdd9aab10fe1495}
+      \field{extradatescope}{labelyear}
+      \field{labeldatesource}{}
+      \true{uniqueprimaryauthor}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{shorttitle}
+      \field{abstract}{Unlike other major professional sports, American football lacks comprehensive statistical ratings for player evaluation that are both reproducible and easily interpretable in terms of game outcomes. Existing methods for player evaluation in football depend heavily on proprietary data, are not reproducible, and lag behind those of other major sports. We present four contributions to the study of football statistics in order to address these issues. First, we develop the R package nflscrapR to provide easy access to publicly available play-by-play data from the National Football League (NFL) dating back to 2009. Second, we introduce a novel multinomial logistic regression approach for estimating the expected points for each play. Third, we use the expected points as input into a generalized additive model for estimating the win probability for each play. Fourth, we introduce our nflWAR framework, using multilevel models to isolate the contributions of individual offensive skill players, and providing estimates for their individual wins above replacement (WAR). We estimate the uncertainty in each player's WAR through a resampling approach specifically designed for football, and we present these results for the 2017 NFL season. We discuss how our reproducible WAR framework, built entirely on publicly available data, can be easily extended to estimate WAR for players at any position, provided that researchers have access to data specifying which players are on the field during each play. Finally, we discuss the potential implications of this work for NFL teams.}
+      \field{annotation}{Comment: 43 pages, 21 figures, presented at NESSIS 2017}
+      \field{month}{7}
+      \field{note}{arXiv:1802.00998 [stat]}
+      \field{shorttitle}{{nflWAR}}
+      \field{title}{{nflWAR}: {A} {Reproducible} {Method} for {Offensive} {Player} {Evaluation} in {Football}}
+      \field{urlday}{24}
+      \field{urlmonth}{1}
+      \field{urlyear}{2026}
+      \field{year}{2018}
+      \field{urldateera}{ce}
+      \verb{doi}
+      \verb 10.48550/arXiv.1802.00998
+      \endverb
+      \verb{file}
+      \verb Full Text PDF:/Users/elisabethmillington/Zotero/storage/5LTUQGZ8/Yurko et al. - 2018 - nflWAR A Reproducible Method for Offensive Player Evaluation in Football.pdf:application/pdf;Snapshot:/Users/elisabethmillington/Zotero/storage/2MG5T7I6/1802.html:text/html
+      \endverb
+      \verb{urlraw}
+      \verb http://arxiv.org/abs/1802.00998
+      \endverb
+      \verb{url}
+      \verb http://arxiv.org/abs/1802.00998
+      \endverb
+      \keyw{Statistics - Applications}
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

@@ -1,0 +1,299 @@
+\documentclass[12pt, letterpaper]{article}
+\usepackage[alldates=year, block=space, style=apa]{biblatex}
+\usepackage{graphicx, amsmath, amssymb, mathtools, float, hyperref} 
+\bibliography{references}
+\usepackage[margin=1in]{geometry}
+
+
+\title{Comparing Age Curves and Random Forests for Quarterback Trajectories}
+\author{Elisabeth Millington}
+\date{25 April 2026}
+
+\begin{document}
+
+\maketitle
+\begin{abstract}
+Forecasting quarterback performance is an important problem in NFL decision-making because quarterbacks are the single most important player for team success and require significant financial investment. This paper compares three approaches for predicting next-season quarterback performance for established NFL quarterbacks: a delta age-curve baseline, a random forest using only age and prior performance, and a full random forest model that incorporates additional contextual variables. The dataset consists of NFL quarterback seasons from 2006 through 2025 and includes variables on prior performance, usage, efficiency, receiving corps strength, and coaching continuity. The delta method provides a simple and interpretable baseline by estimating age-specific average year-to-year changes in quarterback performance. The random forest allows for more individualized predictions. The random forest outperforms the delta baseline on both root mean squared error (RMSE) and mean absolute error (MAE). In addition to improved predictive accuracy, the random forest has an adaptive nearest-neighbor interpretation that allows each prediction to be explained through historically similar player-seasons. The model performance results suggest that quarterback trajectories are better captured by similarity-based machine learning methods than by a single global age curve alone.
+\end{abstract}
+
+\section{Introduction}
+\label{sec:introduction}
+
+Forecasting performance is a prevalent issue in sports analytics, especially in the National Football League (NFL), where team success depends heavily on quarterback play. Quarterbacks have the greatest impact on game outcomes and typically require the largest financial investment on a team. As such, making accurate performance predictions is critical for roster construction, contract negotiation, and long-term planning. However, predicting how an established quarterback's performance will evolve from one season to the next remains a challenging task.
+
+One common approach to modeling performance trajectories is through aging curves, which estimate how player performance changes as a function of age. These methods provide a simple and interpretable framework that has been widely used across sports to describe typical career patterns by position. However, aging curves rely on population-level averages and assume that players follow similar developmental paths. This assumption can be restrictive for quarterbacks, as their performance relies on decision-making, experience, and team context rather than solely on physical ability.
+
+An alternative to global age curves is to use machine learning methods that capture nonlinear relationships and interactions among predictors. In particular, random forests provide a prediction framework while also offering an interpretation as adaptive nearest-neighbor models. Under this interpretation, predictions are informed by historically similar player-seasons rather than a single global relationship. This interpretation allows for a numerical calculation of player similarity, which aligns with the common scouting practice of using "player comparables" (historically similar players) to evaluate prospects.
+
+This paper compares three approaches for predicting next-season quarterback performance: a delta age-curve baseline, a random forest using only age and prior performance, and a full random forest incorporating additional contextual variables. The primary contribution of this paper is two-fold. First, it provides an empirical comparison between a traditional aging-curve approach and a similarity-based machine learning model for forecasting quarterback performance. Second, it demonstrates how random forest predictions can be interpreted through similarity weights, which allows each prediction to be explained in terms of comparable historical player-seasons.
+
+\section{Literature Review}
+\label{sec:literature-review}
+
+The quarterback position in the National Football League is incredibly important and can dictate a team's offensive success. In fact, quarterbacks are the most important position as it pertains to a team’s win/loss record \parencite{hughes_positional_2015}. As a result, it is important for teams to be able to have proper expectations of their quarterback’s performance for the next season. Quarterbacks are often the highest-paid players on a team, and predicting future performance is critical for contract negotiations and extensions, as well as for determining when to draft a new quarterback. 
+
+When defining quarterback performance, it is important to find a metric that captures the complex components of the position. Additionally, it is important to try to separate quarterback strength from the strength (or weakness) of the other offensive players, such as wide receivers and offensive linemen. Most traditional metrics, such as passer rating, do not take into account anything beyond raw quarterback statistics. A study of three different passer rating calculations found that they are highly sensitive to small changes in statistics, rendering them ineffective for evaluating the performance of quarterbacks with similar skill levels \parencite{albert_jump_2019}. This is problematic because many quarterbacks in the NFL are at a relatively similar skill level, so it is important to identify who performs better and is a better value.
+
+One alternative to these traditional passer ratings is ESPN’s Total Quarterback Rating (Total QBR), a quarterback efficiency stat scaled from 0-100 that separates the quarterback’s contributions from those of teammates and does not take garbage time into account \parencite{katz_how_2016}. There are also methods of using data to calculate quarterback performance. One study used spatiotemporal data to evaluate quarterback performance and decision-making \parencite{reyers_quarterback_2021}. However, NFL tracking data is not widely available, which would make it difficult to use for evaluation in this project. Another study provides a method of calculating individual wins above replacement (WAR) for offensive NFL players using play-by-play data \parencite{yurko_nflwar_2018}. Using nflWAR would make it easier to separate quarterback performance from other offensive players, and would also allow non-quarterback offensive strengths (e.g., receiving corps or offensive line) to be used as covariates in the predictive model.
+
+Predicting future performance requires predictive modeling rather than descriptive summary methods, such as passer rating, Total QBR, and expected points added. Most prior research on predicting quarterback success focuses on draft projections based on college statistics, not modeling outcomes for established quarterbacks. For example, Craig and Winchester highlight the importance of collegiate statistics for early-career projections but do not examine how a quarterback’s performance evolves once he becomes an established starter \parencite{craig_predicting_2021}. Another study similarly uses pre-draft information to predict the success of college quarterbacks upon entering the NFL \parencite{wolfson_quarterback_2011}. These frameworks provide insight for draft decision-making and early-career evaluations, but they do not directly address the predictive challenge teams face when predicting quarterbacks' season-by-season performance with multiple years of NFL experience. This gap shows the need for models that capture the dynamics of mid-career performance among established professional quarterbacks.
+
+Traditional approaches to this type of predictive modeling typically rely on global regression-based models that incorporate variables such as age, previous performance, and team context. However, there are some significant limitations to global regression-based models. These models assume homogeneous aging patterns across quarterbacks because they pool across players. However, quarterback performance varies significantly due to many factors. Quarterback performance can largely depend on the strength of the receiving corps, the offensive line, and even the offensive coaching and play-calling \parencite{reyers_quarterback_2021}. Additionally, declines in physical performance with aging may be counteracted by increased cognitive ability and game awareness. Peak performance in explosive/sprint athletic events, such as football, typically occurs in the late 20s and then steadily declines \parencite{allen_age_2014}. Additional baseball studies have found similar results of peak performance in late 20s and decline afterward \parencite{bradbury_peak_2009}. However, in football, one study found that quarterback performance declines in their 20s, and then increases into their 30s \parencite{morvant_effects_2021}. However, this is not a longitudinal study and examines only one season of data. It is entirely possible that the younger quarterbacks in this specific year were less talented than the older quarterbacks, which would explain the higher passer rating of 30 and 40-year-olds. 
+
+When examining this research question, it is therefore important to use a metric such as nflWAR \parencite{yurko_nflwar_2018} that separates quarterback performance from other offensive factors. It is also important to incorporate multiple seasons of data per player and to account for heterogeneity in trajectories, rather than relying on population-level averages.
+
+One approach to prediction is similarity-based modeling, where predictions are informed by historically comparable player seasons. Player comparables are frequently used in football analysis but are rarely formalized within predictive modeling frameworks. Random forests are a type of machine learning model that can perform prediction or classification tasks by combining an ensemble of decision trees \parencite{breiman_random_2001}. Although machine learning methods often achieve high predictive accuracy, they are frequently criticized for lacking interpretability. Interpretability is critical for trusting model predictions in applied decision-making contexts \parencite{ribeiro_why_2016}.
+
+Random forests are particularly useful because they can be interpreted as adaptive nearest-neighbor models \parencite{lin_random_2006}. This interpretation allows each prediction to be broken down into contributions from similar training observations. In this application, random-forest–based similarity enables identification of which prior quarterback seasons most strongly contribute to a given prediction based on the training variables. Rather than assuming a single global aging curve, this approach allows quarterbacks to follow heterogeneous developmental paths, with predictions derived from locally similar players.
+
+Despite the growing use of machine learning in sports analytics, no studies have evaluated whether similarity-based forecasting improves predictions of mid-career NFL quarterback performance relative to traditional regression-based baselines. This gap motivates the research question of whether random-forest–derived player comparables can provide more accurate and interpretable forecasts of quarterback performance for established quarterbacks.
+
+\section{Methodology}
+\label{sec:methodology}
+
+\subsection{Data}
+\label{sec:data}
+
+The NFL season-by-season roster information (player birthdays and teams) and player statistics (ESPN's Total QBR, number of quarterback plays, passing EPA/play, rushing EPA/play, and sack rate) were obtained using the nflreadr package \parencite{ho_nflreadr_2025}. Additional play-by-play data was also obtained using nflreadr. Head coach and offensive coordinator names were collected from Pro-Football-Reference team-season pages and merged to the quarterback-season data \parencite{noauthor_pro_nodate}. The birth date listed on the roster information was used to calculate age for each player-season.  The dataset consists of NFL quarterback seasons from 2006 through 2025, constructed from nflreadr roster, summary, and play-by-play data. Player-seasons were included if the quarterback recorded at least 100 quarterback plays during the season. After filtering, the dataset contains 525 player-seasons representing 110 unique quarterbacks.
+
+\subsubsection{QBR}
+\label{sec:qbr}
+
+The outcome variable in this study is ESPN's Total Quarterback Rating (QBR). QBR is a quarterback efficiency metric scaled from 0 to 100 that is designed to isolate the quarterback's contribution to team offensive success while accounting for game situation and separating quarterback value from teammate effects \parencite{katz_how_2016}. Compared with more traditional quarterback metrics such as passer rating, QBR provides a more complete measure of performance because it incorporates both passing and rushing contributions as well as situational context.
+
+QBR was selected as the target variable because this project focuses on predicting future quarterback performance rather than team success more broadly. In addition, QBR is intended to measure quarterback-specific value more directly than raw box-score statistics such as passing yards or touchdowns, which are more heavily influenced by surrounding offensive context. For each quarterback-season in the sample, next-season QBR is predicted using age, previous performance, and contextual covariates from the prior season.
+
+
+\subsubsection{Receiving Corps EPA}
+\label{sec:receiving-core-epa}
+In order to quantify the wide receiving corps strength for each quarterback, I calculated target-share–weighted xyac\_epa per target metric calculated from the top four receivers on each team. Since this metric is intended to separate receiver strength from quarterback strength, xyac\_epa, which is the EPA gained after the catch starting from where the catch was made \parencite{carl_nflfastr_2026}, is a better measure than overall EPA because it is less quarterback-dependent. For each receiver $r$ in season $s$ on team $t$, $\text{xyac\_epa}_r=\frac{\sum{\text{xyac\_epa}}}{\text{targets}}$ and within each team-season their target share is $\text{target\ share}_r=\frac{\text{targets}_r}{\text{total\ team\ targets}}$. For the purpose of calculating receiving corps strength, I have defined the receivers in a receiving corps as the 4 receivers with the highest target share and that the strength of the receiving corps is the EPA per target generated by that receiving corps. As a result, $$\text{recv\_core\_xyac\_epa\_pt}=\sum_{r \in \text{top4}}(\text{target share}_r \times \text{xyac\_epa}_r).$$
+
+
+\subsection{Delta Age Curve}
+\label{sec:delta}
+
+One way to predict future performance is by using an aging curve adjustment. In this project, the delta method described below is used as a baseline to compare the random forest model. In order to calculate such an age curve, let $y_{p,s}$ denote the quarterback performance metric (Section~\ref{sec:qbr}) for player $p$ in season $s$, and let $a_{p,s}$ denote the player’s age (in years) at a fixed seasonal anchor date. Define the one-year change
+\[
+\Delta_{p,s} = y_{p,s+1} - y_{p,s},
+\]
+which is observed only when the player appears in consecutive seasons.
+
+For each age $a$, the delta method estimates the expected year-to-year change via a weighted mean of observed deltas:
+\begin{equation}
+\label{eq:delta-hat}
+\hat{\Delta}(a) \;=\;
+\frac{\sum\limits_{(p,s):\,a_{p,s}=a} w_{p,s}\,\Delta_{p,s}}
+     {\sum\limits_{(p,s):\,a_{p,s}=a} w_{p,s}},
+\end{equation}
+where $w_{p,s}$ is the number of quarterback plays in season $s$. Weighting by current-season plays gives greater influence to player-seasons with larger play samples, which generally produce more stable estimates of performance.
+
+Given a player-season $(p,s)$ with age $a_{p,s}$, the delta baseline predicts next-season performance by
+\begin{equation}
+\label{eq:delta-pred}
+\hat{y}^{\,\text{delta}}_{p,s+1}
+\;=\; y_{p,s} + \hat{\Delta}(a_{p,s}).
+\end{equation}
+
+This baseline is intentionally simple and interpretable, and it has one important limitation. $\Delta_{p,s}$ is only observed for quarterbacks who play in two consecutive seasons.  This creates survivorship bias because quarterbacks who decline sharply may lose their starting role and therefore disappear from the dataset. Figure \ref{fig:delta_curve} is a visualization of the delta aging curve.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.75\textwidth]{figures/delta_curve.pdf}
+    \caption{\textit{Estimated quarterback aging curve using the delta method. Each point shows the weighted average year-to-year change in QBR for player-seasons at a given age, with point color indicating the number of observed consecutive-season quarterback pairs. The smooth curve summarizes the overall age-related trend.}}
+    \label{fig:delta_curve}
+\end{figure}
+
+The delta model above does not appear to show meaningful age-related patterns in performance change. The delta model is noisy due to a combination of a small sample size and the survivor bias that was previously mentioned. Performance changes are also likely due to individual factors that a global aging curve would not capture, such as team context. 
+
+\subsection{Random Forest Model}
+
+Quarterback performance in the following season is predicted using a random forest regression model. Random forests are an ensemble learning method that combine predictions from many decision trees to improve predictive accuracy and reduce overfitting \parencite{breiman_random_2001}. Each tree is trained on a bootstrap sample of the training data, and at each split a random subset of predictors is considered. The final prediction is the average of the predictions from all trees in the forest.
+
+The target variable is the quarterback performance metric described in Section~\ref{sec:qbr}. Specifically, the model predicts a quarterback’s QBR in season $s+1$ using information from season $s$. This model is trained using the Ranger R package, which is a faster implementation of random forests \parencite{wright_ranger_2017}.
+
+The predictor variables include measures of recent quarterback performance and team context:
+
+\begin{itemize}
+    \item Previous-season QBR
+    \item Number of quarterback plays
+    \item Passing EPA per play
+    \item Rushing EPA per play
+    \item Rush share
+    \item Sack rate
+    \item Quarterback age
+    \item Receiving corps strength (target-share–weighted $xyac\_epa$ per target)
+    \item Indicator variables for offensive coordinator change
+    \item Indicator variables for head coach change
+\end{itemize}
+
+Hyperparameters for the random forest are selected using leave-one-season-out cross-validation. In this type of cross-validation, each season is held out once as the test set while the model is trained on all remaining seasons. Prediction error is evaluated using root-mean-square error (RMSE) between the predicted and observed next-season QBR values. The hyperparameter combination that minimizes cross-validated RMSE is selected for the final model.
+
+The final random forest model is trained using the selected hyperparameters and applied to the full dataset. Variable importance is assessed using permutation importance, which measures the increase in prediction error when a predictor variable is randomly permuted.
+
+To provide a more direct comparison with the delta method, a second, restricted random forest model was trained using only previous-season QBR and age. This model serves as an intermediate benchmark, allowing for evaluation of the incremental predictive value of additional contextual variables beyond age and prior performance.
+
+\subsubsection{Player-Season Comp Similarity Score}
+\label{sec:sim_score}
+
+This method is motivated by the observation that a random forest can be interpreted as an adaptive $k$-nearest neighbors ($k$-NN) model, where neighborhoods are determined by the structure of the decision trees rather than by a fixed distance metric \parencite{lin_random_2006}. Under this interpretation, predictions can be expressed as weighted averages of similar observations from the training data.
+
+In this framework:
+
+\begin{itemize}
+    \item $\vec x_1, \ldots, \vec x_n \in \mathbb{R}^p$ represent the feature vectors for the $n$ training observations.
+    \item $y_1, \ldots, y_n \in \mathbb{R}$ represent the corresponding outcome values.
+    \item $B$ bootstrap samples are drawn from the training data, indexed by $b = 1, \ldots, B$.
+    \item A decision tree is fit to each bootstrap sample.
+    \item $n_{b,i}$ denotes the number of times observation $i$ appears in bootstrap sample $b$.
+    \item $\mathcal{T}_{b,i}$ denotes the terminal node (leaf) in tree $b$ that observation $i$ belongs to.
+    \item $|\mathcal{T}_{b,i}|$ denotes the number of training observations in that terminal node (counting multiplicities from bootstrapping).
+\end{itemize}
+
+If observation $i$ does not appear in bootstrap sample $b$, then $n_{b,i}=0$. In that case, $\mathcal{T}_{b,i}$ is defined as the terminal node to which observation $i$ would be assigned according to the splitting rules of tree $b$.
+
+Suppose the model is queried at a new feature vector $\vec x_0 \in \mathbb{R}^p$. The prediction of decision tree $b$ can be written as
+
+\[
+\hat{y}_b(\vec x_0) = \sum_{i = 1}^{n} w_{b,0,i} \cdot y_i,
+\]
+
+where
+
+\[
+w_{b,0,i} =
+\mathbb{I}\{\mathcal{T}_{b,0} = \mathcal{T}_{b,i}\}
+\cdot
+\frac{n_{b,i}}{|\mathcal{T}_{b,0}|}.
+\]
+
+The weights $w_{b,0,i}$ describe the contribution of each training observation to the prediction. Observations that fall into the same terminal node as $\vec x_0$ form a local neighborhood around that observation \parencite{lin_random_2006}.
+
+The prediction of the random forest is the average of the predictions from all trees:
+
+\[
+\hat{y}(\vec x_0)
+=
+\frac{1}{B}
+\sum_{b = 1}^{B}
+\left(
+\sum_{i = 1}^{n} w_{b,0,i} \cdot y_i
+\right).
+\]
+
+This expression can be rewritten as
+
+\begin{equation}
+\label{eqn:rf-as-knn}
+\hat{y}(\vec x_0) = \sum_{i = 1}^n \bar w_{0,i} \cdot y_i,
+\end{equation}
+
+where
+
+\[
+\bar w_{0,i} = \frac{1}{B} \sum_{b = 1}^{B} w_{b,0,i}
+\]
+
+is the average weight across all trees.
+
+Equation (\ref{eqn:rf-as-knn}) shows that the random forest prediction can be interpreted as a weighted average of outcomes from the training data. Observations that frequently appear in the same terminal nodes as $\vec x_0$ receive larger weights and therefore have a stronger influence on the prediction.
+
+\subsubsection{Similarity Scores}
+
+The weights $\bar w_{0,i}$ can be interpreted as similarity scores between the query observation $\vec x_0$ and each training observation $\vec x_i$. The similarity score is defined as
+
+\begin{equation}
+\label{eqn:similarity}
+\bar w_{0,i} =
+\frac{1}{B}
+\sum_{b = 1}^{B}
+\frac{n_{b,i}}{|\mathcal{T}_{b,0}|}
+\cdot
+\mathbb{I}\{\mathcal{T}_{b,0} = \mathcal{T}_{b,i}\}.
+\end{equation}
+
+Consider a simple example with $n=10$ training observations and a single bootstrap sample $b$. Suppose the bootstrap multiplicities are given by $n_{b,1}=n_{b,2}=n_{b,3}=0$, $n_{b,4}=\cdots=n_{b,8}=1$, $n_{b,9}=2$, and $n_{b,10}=3$.  Suppose that for a query point $\vec x_0$, the terminal node $\mathcal{T}_{b,0}$ contains observations 8, 9, and 10. Equivalently $\mathcal{T}_{b,0}=\mathcal{T}_{b,8}=\mathcal{T}_{b,9}=\mathcal{T}_{b,10}$, so the indicator term equals 1 for $i\in\{8,9,10\}$ and 0 otherwise. The leaf size is then $|\mathcal{T}_{b,0}|=1+2+3=6$. As such, the weights in this tree are $w_{b,0,8}=1/6$, $w_{b,0,9}=2/6$, and $w_{b,0,10}=3/6$, while all other $w_{b,0,i}=0$.  Thus, in this tree, observation 10 is considered most similar to $\vec x_0$, observation 9 is next most similar, and observation 8 least similar among the neighbors in that leaf. Averaging these contributions over all trees produces $\bar w_{0,i}$, which reflects the frequency and strength in which each training observation co-occurs with $\vec x_0$ across the forest.
+
+This score measures how often the two observations fall into the same terminal nodes across the forest. The score ranges from 0 to 1 and is later expressed as a percentage from 0\% to 100\%. Larger values indicate that the observations are more similar with respect to the predictive features. These similarity weights allow the model to identify historically comparable player-seasons (‘player comps’) that most strongly influence a prediction.
+
+An advantage of this similarity definition is that it is adaptive. Unlike Euclidean distance, which treats all features equally, random forests implicitly place greater weight on features that are more important for predicting the outcome \parencite{lin_random_2006}. As shown in (\ref{eqn:rf-as-knn}), the similarity scores also recover the random forest prediction itself: the prediction for $\vec x_0$ is obtained by taking the weighted average of the training outcomes using $\bar w_{0,i}$ as weights. The similarity score is not symmetric. In general, $\bar w_{0,i} \ne \bar w_{i,0}$.
+
+\section{Results}
+\label{sec:results}
+
+\subsection{Random Forest Model}
+
+The predictive performance of the delta age-curve baseline and the random forest model was evaluated using leave-one-season-out cross-validation. Prediction accuracy was measured using root-mean-square error (RMSE) and mean absolute error (MAE) between predicted and observed next-season QBR values. Table \ref{tab:performance_comp} shows that the age and QBR random forest performs better than the delta method but worse than the full random forest. This suggests that incorporating nonlinear relationships improves predictive performance even with limited inputs, and that including additional contextual variables further enhances accuracy. While the delta method provides a simple baseline, random forests can better account for heterogeneity across quarterbacks of similar age. Figure \ref{fig:pred_vs_actual} shows the predicted values against the actual values for all three models.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{figures/pred_vs_act.pdf}
+    \caption{\textit{Prediction vs. actual values for all three models.}}
+    \label{fig:pred_vs_actual}
+\end{figure}
+
+\begin{table}[H]
+	\centering
+	\label{tab:performance_comp}
+	\input{tables/performance_comp}
+	\caption{\textit{Comparison of full random forest model, age and QBR random forest model, and delta model RMSE and MAE. The full random forest model outperformed the other two models in both error metrics.}}
+	\label{tab:performance_comp}
+\end{table}
+
+\subsection{Variable Importance}
+
+Figure \ref{fig:importance} shows the permutation importance of each predictor variable in the random forest. Previous-season QBR is the most important predictor, which is consistent with the expectation that recent quarterback performance is highly informative about near-future performance. Passing EPA per play is also highly important, suggesting that play-level passing efficiency provides additional predictive value beyond QBR alone. 
+
+Changes in head coaches and offensive coordinators also appear to be important predictors. This indicates that changes in offensive system and play-calling environment may affect year-to-year quarterback performance. Age appears to be the least important predictor variable, although it may still affect prediction through interactions with other variables. These results suggest that forecasting quarterback performance benefits from combining prior production with measures of offensive context rather than relying on a single age-based adjustment.
+
+\begin{figure}[H]
+    \centering
+    \includegraphics[width=0.7\textwidth]{figures/importance.pdf}
+    \caption{\textit{Permutation variable importance from the random forest model. Previous-season QBR is the most important predictor of next-season QBR, followed by passing efficiency, coaching continuity, usage, and age-related/contextual variables.}}
+    \label{fig:importance}
+\end{figure}
+
+\subsection{2026 Quarterback Case Study}
+
+Table \ref{tab:top_predictions} reports 2026 predictions for selected quarterbacks for both methods of prediction. In many cases, the delta method and random forest produce similar overall rankings, but they differ in magnitude. This reflects the fact that the delta method applies a population-level age adjustment, whereas the random forest generates more individualized forecasts using a broader set of predictors. As a result, quarterbacks of similar age can receive meaningfully different forecasts when their recent performance, coaching environment, or playing context differ.
+
+\begin{table}[H]
+	\centering
+	\input{tables/top_predictions}
+	\caption{\textit{Full random forest, basic random forest, and delta-method predictions for selected quarterbacks entering the 2026 season. Differences between the three approaches reflect the random forest's ability to capture non-linear relationships and its use of prior-performance and contextual variables beyond age alone.}}
+	\label{tab:top_predictions}
+\end{table}
+
+Table \ref{tab:comps} provides additional interpretability by listing the top historical player-season comparables identified by the random forest similarity weights from the full random forest model. These comparables are the result of applying the methodology from Section \ref{sec:sim_score}. Larger similarity percentages indicate that a historical player-season contributed more to the prediction.
+
+\begin{table}[H]
+	\centering
+	\resizebox{\textwidth}{!} {
+	\input{tables/comps}}
+	\caption{\textit{Top historical player-season comparables identified by the random forest similarity weights for selected 2026 quarterback forecasts. Larger similarity percentages indicate that a historical player-season had a stronger influence on the model's prediction.}}
+	\label{tab:comps} 
+\end{table}
+
+Together, Tables \ref{tab:top_predictions} and \ref{tab:comps} highlight an advantage of the random forest approach over the delta baseline. The delta method produces a prediction based solely on age-specific average change and does not explain why it is appropriate for a particular quarterback. On the other hand, the random forest provides both a forecast and a set of historically similar player-seasons that help explain the prediction. This interpretability is particularly useful in an applied football setting, where front offices may want both accurate forecasts and transparent reasoning behind them.
+
+\section{Web Application}
+
+There is an accompanying web application that allows users to select a quarterback and season and view the corresponding predicted next-season QBR and player-seasons with the highest similarity scores from the random forest predictions. The URL is \url{https://elisabethm13.shinyapps.io/qb-age-curve/}.
+
+\section{Discussion}
+
+The results of this study suggest that quarterback performance trajectories are not effectively captured by a single global aging curve. The delta method offers a simple and interpretable baseline, but its predictive performance is limited by noise, survivor bias, and its inability to account for player-specific and contextual factors. In contrast, the full random forest model achieves a substantially lower prediction error by incorporating more variables. The intermediate performance of the age and QBR random forest suggests that both model flexibility and additional contextual information contribute to predictive gains. The importance of previous-season QBR and passing EPA per play in the full model indicates that recent performance and underlying efficiency are strong indicators of next season's performance. Additionally, the importance of coaching changes highlights the role of offensive environment in shaping quarterback performance. These findings are consistent with the idea that quarterback success is influenced by both individual ability and surrounding context. 
+
+One advantage of the random forest model is its interpretability through similarity weights, which allow for each prediction to be broken down into contributions from similar historical observations. This framework is similar to the common practice of using "player comparables" to evaluate prospects. As such, the similarity score framework bridges the gap between statistical modeling and applied football analysis. 
+
+However, this project has several limitations. First, the dataset is relatively small, with only 525 player-seasons, which may limit the stability of both models. Second, survivor bias is an issue, particularly for the delta method, as quarterbacks who do not continue to play are excluded from the calculation of year-to-year changes. Future work could address these limitations by increasing the size of the dataset or using alternative modeling approaches, such as gradient boosting.
+
+\section{Conclusion}
+
+This paper compares three approaches for predicting next-season quarterback performance: a delta age-curve baseline, an age and QBR random forest model, and a full random forest model incorporating additional variables. The results show that the random forest outperforms the delta method on both RMSE and MAE, indicating that quarterback trajectories are not fully explained by age alone.
+
+The findings highlight the importance of incorporating prior performance, efficiency metrics, and team context when forecasting quarterback outcomes. In addition to improved predictive accuracy, the random forest is interpretable through its similarity-based framework. By expressing predictions as weighted averages of comparable historical player-seasons, the model offers both accurate forecasts and transparent explanations.
+
+These results suggest that similarity-based machine learning methods provide a more flexible and informative framework for modeling quarterback performance than traditional age-based approaches. This has practical implications for NFL teams, as more accurate and interpretable forecasts can support decision-making across contract evaluation, roster construction, and long-term planning.
+
+\printbibliography
+\end{document}
